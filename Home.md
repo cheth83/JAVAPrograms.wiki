@@ -179,16 +179,16 @@ As Generics supports only objects, primitives have to be converted everytime, wi
 * SortedSet (interface) extends Set. 
 *  TreeSet. 
 
-3.Queue (interface) extends Collection  
+3. Queue (interface) extends Collection  
 * PriorityQueue implements Queue
 * Deque (interface) extends Queue
 * ArrayDeque
 
 
 **Map (interface)**.  
-HashMap.  
-LinkedHashMap (maintains insertion order of keys).  
-Hashtable (old one, usage is not preferred.).  
-SortedMap (interface) extends Map.  
-TreeMap.  
+* HashMap.  
+* LinkedHashMap (maintains insertion order of keys).  
+* Hashtable (old one, usage is not preferred.).  
+* SortedMap (interface) extends Map.  
+* TreeMap.  
 
