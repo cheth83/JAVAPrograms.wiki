@@ -20,8 +20,8 @@ Graal is a complete rewrite of the JIT compiler in Java from scratch. Previous J
  
  
 **Mechanism provided by OOP for reusing implementation**  
-Inheritance -> is-a relationship. SubClass is a type if SuperClass. Car is-a Vehicle.  
-Composition -> has-a relationship. Computer has processor, Memory, etc.  
+_Inheritance_ -> is-a relationship. SubClass is a type if SuperClass. Car is-a Vehicle.  
+_Composition_ -> has-a relationship. Computer has processor, Memory, etc.  
 Composition is the strongest form of association, which means that the object(s) that compose or are contained by one object are destroyed too when that object is destroyed.  
 Summary - Composition should be favoured over inheritance.
  
@@ -78,7 +78,7 @@ Implementing class can override this method.
 _Static method_
 Similar to default method but implementing class can’t override this method.
 
-**Stream**
+**Stream- **
 Collections are in-memory data structure, they hold value.
 Stream is a data structure that is computed on-demand.
 - It doesn’t store data.
@@ -86,10 +86,10 @@ Stream is a data structure that is computed on-demand.
 - Supports sequential & Parallel processing
 
 **Stream used lot of Functional interfaces, important one’s are below**.  
-Function<T, R> -> takes one type of argument and returns another type.  
-Predicate -> predicate against which elements of the stream are tested (Used to filter elements from the stream).  
-Consumer -> accepts single argument & doesn’t return. It can be used to perform some action on all the elements of the stream like ex: printing.  
-Supplier -> we can generate new values in the stream.  
+_Function<T, R>_ -> takes one type of argument and returns another type.  
+_Predicate_ -> predicate against which elements of the stream are tested (Used to filter elements from the stream).  
+_Consumer_ -> accepts single argument & doesn’t return. It can be used to perform some action on all the elements of the stream like ex: printing.  
+_Supplier_ -> we can generate new values in the stream.  
 
 Intermediate operations (short circuiting operations) -> accepts a stream, does something, returns a new stream.  
 Produce finite stream from infinite streams. ex: filter(), map(), sorted(), limit(), flatmap(), etc
@@ -107,6 +107,7 @@ We can use lambda expressions to instantiate them, this avoids using bulky anony
 Since there is only one abstract function in the functional interfaces, there is no confusion in applying the lambda expression to the method.  
 Lambda Expressions syntax is (argument) -> (body).  
 Example: Runnable r1 = () -> System.out.println("My Runnable");  
+
 _Advantages_
 1. Reduced lines of code
 2. Sequential and Parallel Execution Support
@@ -118,7 +119,7 @@ Is used to refer to a method without invoking it or to a constructor without cre
  
 **Functional programming**.  
 Functions can be assigned to variables.  
-`IntPredicate isDivisible = index -> number % index == 0;`. 
+`IntPredicate isDivisible = index -> number % index == 0;`.  
 Functions can be passed as parameters to another function.  
 Functions can be returned from another function.  
 
