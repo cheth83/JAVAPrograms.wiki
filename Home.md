@@ -22,10 +22,11 @@ Graal is a complete rewrite of the JIT compiler in Java from scratch. Previous J
  
  
 **Mechanism provided by OOP for reusing implementation**
-=>Composition should be favoured over inheritance.
+
 Inheritance -> is-a relationship. SubClass is a type if SuperClass. Car is-a Vehicle.
 Composition -> has-a relationship. Computer has processor, Memory, etc.
 Composition is the strongest form of association, which means that the object(s) that compose or are contained by one object are destroyed too when that object is destroyed.
+Summary - Composition should be favoured over inheritance.
  
 **Volatile** keyword
 volatile keyword marks a variable to always go to main memory, for both reads and writes, in the case of multiple threads accessing it.
