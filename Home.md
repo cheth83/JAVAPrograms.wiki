@@ -25,16 +25,6 @@ Composition -> has-a relationship. Computer has processor, Memory, etc.
 Composition is the strongest form of association, which means that the object(s) that compose or are contained by one object are destroyed too when that object is destroyed.  
 Summary - Composition should be favoured over inheritance.
  
-**Volatile** keyword
-volatile keyword marks a variable to always go to main memory, for both reads and writes, in the case of multiple threads accessing it.
-In Java, each thread has a separate memory space known as working memory; this holds the values of different variables used for performing operations. After performing an operation, thread copies the updated value of the variable to the main memory, and from there other threads can read the latest value.
- 
-**Autoboxing** is the automatic conversion that the Java compiler makes between the primitive types and their corresponding object wrapper classes. For example, converting an int to an Integer, a double to a Double, and so on. If the conversion goes the other way, this is called unboxing.
- 
-**Wrapper classes** -> int to Integer
-As Generics supports only objects, primitives have to be converted everytime, with wrapper classes, this can be handled.
- 
- 
 **Java 11 (Sep 2018, Java 11 is the second LTS release after Java 8)**  
 New String methods.  
 New File methods.  
@@ -153,6 +143,15 @@ To read data from keyboard:
 InputStreamReader r=new InputStreamReader(System.in);   
 BufferedReader br=new BufferedReader(r);
             br.readline();
+ 
+ **Volatile** keyword
+volatile keyword marks a variable to always go to main memory, for both reads and writes, in the case of multiple threads accessing it.
+In Java, each thread has a separate memory space known as working memory; this holds the values of different variables used for performing operations. After performing an operation, thread copies the updated value of the variable to the main memory, and from there other threads can read the latest value.
+ 
+**Autoboxing** is the automatic conversion that the Java compiler makes between the primitive types and their corresponding object wrapper classes. For example, converting an int to an Integer, a double to a Double, and so on. If the conversion goes the other way, this is called unboxing.
+ 
+**Wrapper classes** -> int to Integer
+As Generics supports only objects, primitives have to be converted everytime, with wrapper classes, this can be handled.
  
  
  
