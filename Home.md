@@ -160,5 +160,8 @@ In Java, each thread has a separate memory space known as working memory; this h
 **Wrapper classes** -> int to Integer
 As Generics supports only objects, primitives have to be converted everytime, with wrapper classes, this can be handled.
  
- 
- 
+**Thowable** 
+1. Exception
+* Checked exception (throws at compile time. If some code within a method throws a checked exception, then the method must either handle the exception or it must specify the exception using throws keyword.)
+* Un-checked exception (throws at run time - like NullPointer exception)
+2. Error
