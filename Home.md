@@ -37,17 +37,17 @@ As Generics supports only objects, primitives have to be converted everytime, wi
  
  
 **Java 11 (Sep 2018, Java 11 is the second LTS release after Java 8)**
-New String methods
-New File methods
-Optional.isEmpty()
-Local-Variable Syntax for Lambda Parameters
+New String methods.
+New File methods.
+Optional.isEmpty().
+Local-Variable Syntax for Lambda Parameters.
 Java HelloWorld.java -> can directly run program. This in turn compiles java program and then runs.
-HTTP Client  (java.net.http)
+HTTP Client (java.net.http).
  
  
 **Java 10 (Mar 2018)**
-Local variable Type Inference
-var can be used instead of actual data type. Based on RHS information, compiler assigns correct data type during compilaion.
+**Local variable Type Inference**
+var can be used instead of actual data type. Based on RHS information, compiler assigns correct data type during compilation.
 var is not a keyword, It’s a reserved type name.
 anonymous class types or objects can be assigned to var.
 var can be used for Non Denotable Type (An expression that cannot be inferred to a specific type is known as Non Denotable Type).
@@ -55,11 +55,11 @@ _Example:_
 `var list = new ArrayList<String>(); // infers ArrayList<String>`
 `var stream = list.stream();         // infers Stream<String>`
 _Limitations_
-Cannot use ‘var’ on variables without initializer. var x;
+Cannot use ‘var’ on variables without initialiser. var x;
 Cannot be used for multiple variable definition.  var x = 5, y = 10;
-Null cannot be used as an initializer for var.          var author = null;
+Null cannot be used as an initialiser for var.          var author = null;
 Cannot have extra array dimension brackets.       var actorArr[] = new Actor[10];
-Poly expressions that have lambdas, method references, and array initializers, will trigger an error.
+Poly expressions that have lambdas, method references, and array initialisers, will trigger an error.
 var min = (a, b) -> a < b ? a : b;
 var minimum = Math::min;
 var nums = {1,2,3,4,5};
