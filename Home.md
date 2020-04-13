@@ -46,7 +46,9 @@ HTTP Client (java.net.http).
  
  
 **Java 10 (Mar 2018)-**
+
 **Local variable Type Inference**
+
 var can be used instead of actual data type. Based on RHS information, compiler assigns correct data type during compilation.
 var is not a keyword, It’s a reserved type name.
 anonymous class types or objects can be assigned to var.
@@ -65,23 +67,25 @@ var minimum = Math::min;
 var nums = {1,2,3,4,5};
 
 
-**Java 9 (Sep 2017)**
+**Java 9 (Sep 2017)-**
 JShell (Java Shell or REPL – Read, Evaluate, Print Loop)
-Factory Methods for Immutable List, Set, Map and Map.Entry
-Private methods in Interfaces
+Factory Methods for Immutable List, Set, Map and Map.Entry.
+Private methods in Interfaces.
 Java 9 Module System -> Modules, above package.
-Process API Improvements
-Try with Resources Improvement
-Reactive Streams
-HTTP 2 client
+Process API Improvements.
+Try with Resources Improvement.
+Reactive Streams.
+HTTP 2 client.
 
 
-**Java 8 (March 2014)**
-Interface – Default & Static methods
-Streams
-Lambda expressions
-Date & Time API
- 
+**Java 8 (March 2014)-** new features:
+
+Interface – Default & Static methods.
+Streams.
+Lambda expressions.
+Date & Time API.
+Options 
+
 **Interface –**
 **Default method**
 You can provide method implementation by making method default, this doesn’t break implementation classes.
@@ -90,26 +94,24 @@ Implementing class can override this method.
 Similar to default method but implementing class can’t override this method.
 
 **Stream**
-Collections are in-memory data structure, they hold value
+Collections are in-memory data structure, they hold value.
 Stream is a data structure that is computed on-demand.
-                It doesn’t store data.
-                Consumable, there is no way to reference for future usage.
-                Supports seqential & Parallel processing
-Stream API interfaces & classes are in java.util.stream package
- 
+- It doesn’t store data.
+- Consumable, there is no way to reference for future usage.
+- Supports sequential & Parallel processing
+
 **Stream used lot of Functional interfaces, important one’s are below**
 Function<T, R> -> takes one type of argument and returns another type.
-Predicate -> predicate against which elements of the stream are tested.
-                        Used to filter elements from the stream
+Predicate -> predicate against which elements of the stream are tested (Used to filter elements from the stream).
 Consumer -> accepts single argument & doesn’t return. It can be used to perform some action on all the elements of the stream like ex: printing.
-Supplier -> we can generate new values in the stream
+Supplier -> we can generate new values in the stream.
  
 Intermediate operations (short circuiting operations) -> accepts a stream, does something, returns a new stream
                                                                                                 Produce finite stream from infinite streams.
 filter(), map(), sorted(), limit(), flatmap(), etc
  
 Terminal operations -> consumes a stream, after this we can’t use stream
-forEach(), count(), reduce(), toArray(), collect()
+forEach(), count(), reduce(), toArray(), collect().
  
  
 **Functional Interface**
@@ -133,8 +135,6 @@ Higher efficiency with laziness
  
 **Method and Constructor References**
 Is used to refer to a method without invoking it or to a constructor without creating new instance
- 
-**Optional<T>**
  
 **Functional programming**
 Functions can be assigned to variables. IntPredicate isDivisible = index -> number % index == 0;
