@@ -79,8 +79,11 @@ _Static method_
 Similar to default method but implementing class can’t override this method.
 
 **Stream- **
-Collections are in-memory data structure, they hold value.
-Stream is a data structure that is computed on-demand.
+Collections are in-memory data structure (mostly about storing and accessing data), they hold value.  
+whereas Streams is mostly about describing computations on data. The key point here is that the Streams API allows and encourages the elements within a stream to be processed in parallel.  
+Iterate through the elements one by one using a for-each loop -> external iteration.  
+Iterate through streams API -> internal iteration. 
+ 
 - It doesn’t store data.
 - Consumable, there is no way to reference for future usage.
 - Supports sequential & Parallel processing
