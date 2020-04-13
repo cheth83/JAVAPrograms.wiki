@@ -122,7 +122,7 @@ Lot of functional interfaces are defined in java.util.function package
 **Lambda Expression** are the way through which we can visualize functional programming.
 As Java is pure OO language, we can’t have functions without objects. That’s why Java language provide support for using lambda expressions only with functional interfaces.
 We can use lambda expressions to instantiate them, this avoids using bulky anonymous class implementation.
-Since there is only one abstract function in the functional interfaces, there is no confusion in applying the lambda expression to the method
+Since there is only one abstract function in the functional interfaces, there is no confusion in applying the lambda expression to the method.  
 Lambda Expressions syntax is (argument) -> (body)
 Example: Runnable r1 = () -> System.out.println("My Runnable");
 
