@@ -165,3 +165,32 @@ As Generics supports only objects, primitives have to be converted everytime, wi
 * Checked exception (throws at compile time. If some code within a method throws a checked exception, then the method must either handle the exception or it must specify the exception using throws keyword.)
 * Un-checked exception (throws at run time - like NullPointer exception)
 2. Error (are used by the Java run-time system(JVM) to indicate errors having to do with the run-time environment itself(JRE). StackOverflowError is an example of such an error.)
+
+
+**Collection (interface)**.  
+1. _List_ (interface) extends Collection.  
+* ArrayList implements List (dynamic array. Manipulation is slow. better for storing and accessing data).  
+* _Vector_ (Synchronized – thread safe, version of ArrayList).  
+* _LinkedList_ (doubly linked list. Manipulation is faster. better for manipulation data).  
+
+2. Set (interface) extends Collection
+*  HashSet.  
+*  LinkedHashSet.  
+* SortedSet (interface) extends Set. 
+*  TreeSet. 
+
+3.Queue (interface) extends Collection
+PriorityQueue implements Queue
+                        Deque (interface) extends Queue
+                        Blockingqueue (interface) extends Queue
+                                                
+                                                ArrayDeque
+                                                ArrayBlockingQueue
+                                                LinkedBlockingQueue
+Map (interface)
+                SortedMap (interface) extends Map
+            NavigableMap (interface) extends SortedMap
+                        HashMap
+                        Hashtable (Synchronized – thread safe, version of HashMap)
+                        LinkedHashMap (maintains insertion order of keys)
+                        TreeMap
