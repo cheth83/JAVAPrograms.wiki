@@ -100,7 +100,10 @@ forEach(), count(), reduce(), toArray(), collect().
  
 **Functional Interface**
 Interface with exactly one abstract method is called Functional Interface.  
-           
+The signature of the abstract method (called function descriptor) can describe the signature of a lambda expression.  
+Java compiler could infer the types of the parameters of a lambda expression by using the context in which the lambda appears.  
+Method references are syntactic sugar for lambda expressions that forwards their arguments.  
+
 **Lambda Expression** are the way through which we can visualise functional programming.  
 As Java is pure OO language, we can’t have functions without objects. That’s why Java language provide support for using lambda expressions only with functional interfaces.  
 We can use lambda expressions to instantiate them, this avoids using bulky anonymous class implementation.  
