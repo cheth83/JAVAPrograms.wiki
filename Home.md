@@ -4,26 +4,26 @@ Statically typed language
 Java compiler (javac program), compiles the Java source code (.java files), into Java bytecodes (.class files).
 Java bytecodes are the intermediate language. It is called intermediate because it is not understandable and executable by the real computing device, the CPU, so it is an intermediate form between the source code and the CPU-executable “native” machine code.
 
-**How program executes in JVM -**
-**Interpreting** - Executing the intermediate code directly. In other and better words, “interpreting” the intermediate code. JVM is (or more properly has) a Java language interpreter. As you know, JVM is executed by running the “java” program. These are usually slower.
+**How program executes in JVM -**. 
+**Interpreting** - Executing the intermediate code directly. In other and better words, “interpreting” the intermediate code. JVM is (or more properly has) a Java language interpreter. As you know, JVM is executed by running the “java” program. These are usually slower.  
 **(JIT compiler) Just In Time** - Just before executing the intermediate code, compiling it into the native code, and letting the CPU run the very freshly generated native code. So the compilation is Just In Time of the execution.
-Just-in-time compilation is also known as dynamic translation.
+Just-in-time compilation is also known as dynamic translation.  
 **(AOT compiler) Ahead Of Time** - Before everything, before running the program, compiling the intermediate code to the native code and letting the CPU run it from the beginning. So the compilation is before/Ahead Of execution Time.
 
-**JVM Compilers-**
+**JVM Compilers-**. 
 Current JIT compiler is called HotSpot. HotSpot contains two separate JIT compilers, known as C1 and C2.
 
 A Java program starts off in interpreted mode. After a bit of execution, frequently called methods are identified and compiled - first using C1 and then, if HotSpot detects an even higher number of calls, the method will be recompiled using C2. This strategy is known as "Tiered Compilation" and is the default approach taken by HotSpot.
-C2 was enormously successful but delivering diminishing returns in recent years and no major improvements have been implemented in the compiler in the last several years and code has become hard to maintain and extend.
+C2 was enormously successful but delivering diminishing returns in recent years and no major improvements have been implemented in the compiler in the last several years and code has become hard to maintain and extend.  
 **Graal** – Java based JIT complier introduced in Java 10 for experimentation.
 It brings Ahead of Time (AOT) compilation in java world. It also supports polyglot language interpretation.
 Graal is a complete rewrite of the JIT compiler in Java from scratch. Previous JIT complier was written in c++.
  
  
-**Mechanism provided by OOP for reusing implementation**
-Inheritance -> is-a relationship. SubClass is a type if SuperClass. Car is-a Vehicle.
-Composition -> has-a relationship. Computer has processor, Memory, etc.
-Composition is the strongest form of association, which means that the object(s) that compose or are contained by one object are destroyed too when that object is destroyed.
+**Mechanism provided by OOP for reusing implementation**. 
+Inheritance -> is-a relationship. SubClass is a type if SuperClass. Car is-a Vehicle.  
+Composition -> has-a relationship. Computer has processor, Memory, etc.  
+Composition is the strongest form of association, which means that the object(s) that compose or are contained by one object are destroyed too when that object is destroyed.  
 Summary - Composition should be favoured over inheritance.
  
 **Volatile** keyword
@@ -37,11 +37,11 @@ As Generics supports only objects, primitives have to be converted everytime, wi
  
  
 **Java 11 (Sep 2018, Java 11 is the second LTS release after Java 8)-**
-New String methods.
-New File methods.
-Optional.isEmpty().
-Local-Variable Syntax for Lambda Parameters.
-Java HelloWorld.java -> can directly run program. This in turn compiles java program and then runs.
+New String methods.  
+New File methods.  
+Optional.isEmpty().  
+Local-Variable Syntax for Lambda Parameters.  
+Java HelloWorld.java -> can directly run program. This in turn compiles java program and then runs.  
 HTTP Client (java.net.http).
  
  
@@ -124,9 +124,7 @@ As Java is pure OO language, we can’t have functions without objects. That’s
 We can use lambda expressions to instantiate them, this avoids using bulky anonymous class implementation.
 Since there is only one abstract function in the functional interfaces, there is no confusion in applying the lambda expression to the method.  
 Lambda Expressions syntax is (argument) -> (body)
-Example: Runnable r1 = () -> System.out.println("My Runnable");
-
-
+Example: Runnable r1 = () -> System.out.println("My Runnable");  
 **Advantages**
 1. Reduced lines of code
 2. Sequential and Parallel Execution Support
