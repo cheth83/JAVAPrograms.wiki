@@ -36,7 +36,7 @@ In Java, each thread has a separate memory space known as working memory; this h
 As Generics supports only objects, primitives have to be converted everytime, with wrapper classes, this can be handled.
  
  
-**Java 11 (Sep 2018, Java 11 is the second LTS release after Java 8)**
+**Java 11 (Sep 2018, Java 11 is the second LTS release after Java 8)-**
 New String methods.
 New File methods.
 Optional.isEmpty().
@@ -45,7 +45,7 @@ Java HelloWorld.java -> can directly run program. This in turn compiles java pro
 HTTP Client (java.net.http).
  
  
-**Java 10 (Mar 2018)**
+**Java 10 (Mar 2018)-**
 **Local variable Type Inference**
 var can be used instead of actual data type. Based on RHS information, compiler assigns correct data type during compilation.
 var is not a keyword, It’s a reserved type name.
