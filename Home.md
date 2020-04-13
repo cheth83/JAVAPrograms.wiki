@@ -5,7 +5,6 @@ Java compiler (javac program), compiles the Java source code (.java files), into
 Java bytecodes are the intermediate language. It is called intermediate because it is not understandable and executable by the real computing device, the CPU, so it is an intermediate form between the source code and the CPU-executable “native” machine code.
 
 **How program executes in JVM -**
-
 **Interpreting** - Executing the intermediate code directly. In other and better words, “interpreting” the intermediate code. JVM is (or more properly has) a Java language interpreter. As you know, JVM is executed by running the “java” program. These are usually slower.
 **(JIT compiler) Just In Time** - Just before executing the intermediate code, compiling it into the native code, and letting the CPU run the very freshly generated native code. So the compilation is Just In Time of the execution.
 Just-in-time compilation is also known as dynamic translation.
@@ -22,7 +21,6 @@ Graal is a complete rewrite of the JIT compiler in Java from scratch. Previous J
  
  
 **Mechanism provided by OOP for reusing implementation**
-
 Inheritance -> is-a relationship. SubClass is a type if SuperClass. Car is-a Vehicle.
 Composition -> has-a relationship. Computer has processor, Memory, etc.
 Composition is the strongest form of association, which means that the object(s) that compose or are contained by one object are destroyed too when that object is destroyed.
