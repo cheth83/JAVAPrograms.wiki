@@ -11,8 +11,7 @@ Just-in-time compilation is also known as dynamic translation.
 **(AOT compiler) Ahead Of Time** - Before everything, before running the program, compiling the intermediate code to the native code and letting the CPU run it from the beginning. So the compilation is before/Ahead Of execution Time.
 
 **JVM Compilers-**. 
-Current JIT compiler is called HotSpot. HotSpot contains two separate JIT compilers, known as C1 and C2.
-
+Current JIT compiler is called HotSpot. HotSpot contains two separate JIT compilers, known as C1 and C2.  
 A Java program starts off in interpreted mode. After a bit of execution, frequently called methods are identified and compiled - first using C1 and then, if HotSpot detects an even higher number of calls, the method will be recompiled using C2. This strategy is known as "Tiered Compilation" and is the default approach taken by HotSpot.
 C2 was enormously successful but delivering diminishing returns in recent years and no major improvements have been implemented in the compiler in the last several years and code has become hard to maintain and extend.  
 **Graal** – Java based JIT complier introduced in Java 10 for experimentation.
@@ -20,7 +19,7 @@ It brings Ahead of Time (AOT) compilation in java world. It also supports polygl
 Graal is a complete rewrite of the JIT compiler in Java from scratch. Previous JIT complier was written in c++.
  
  
-**Mechanism provided by OOP for reusing implementation**. 
+**Mechanism provided by OOP for reusing implementation**  
 Inheritance -> is-a relationship. SubClass is a type if SuperClass. Car is-a Vehicle.  
 Composition -> has-a relationship. Computer has processor, Memory, etc.  
 Composition is the strongest form of association, which means that the object(s) that compose or are contained by one object are destroyed too when that object is destroyed.  
@@ -36,7 +35,7 @@ In Java, each thread has a separate memory space known as working memory; this h
 As Generics supports only objects, primitives have to be converted everytime, with wrapper classes, this can be handled.
  
  
-**Java 11 (Sep 2018, Java 11 is the second LTS release after Java 8)-**
+**Java 11 (Sep 2018, Java 11 is the second LTS release after Java 8)**  
 New String methods.  
 New File methods.  
 Optional.isEmpty().  
@@ -45,52 +44,48 @@ Java HelloWorld.java -> can directly run program. This in turn compiles java pro
 HTTP Client (java.net.http).
  
  
-**Java 10 (Mar 2018)-**
-
-**Local variable Type Inference**
-
-var can be used instead of actual data type. Based on RHS information, compiler assigns correct data type during compilation.
-var is not a keyword, It’s a reserved type name.
-anonymous class types or objects can be assigned to var.
-var can be used for Non Denotable Type (An expression that cannot be inferred to a specific type is known as Non Denotable Type).
-_Example:_
-`var list = new ArrayList<String>(); // infers ArrayList<String>`
-`var stream = list.stream();         // infers Stream<String>`
-_Limitations_
-Cannot use ‘var’ on variables without initialiser. var x;
-Cannot be used for multiple variable definition.  var x = 5, y = 10;
-Null cannot be used as an initialiser for var.          var author = null;
-Cannot have extra array dimension brackets.       var actorArr[] = new Actor[10];
-Poly expressions that have lambdas, method references, and array initialisers, will trigger an error.
-var min = (a, b) -> a < b ? a : b;
-var minimum = Math::min;
-var nums = {1,2,3,4,5};
+**Java 10 (Mar 2018)**  
+**Local variable Type Inference**  
+var can be used instead of actual data type. Based on RHS information, compiler assigns correct data type during compilation.  
+var is not a keyword, It’s a reserved type name.  
+anonymous class types or objects can be assigned to var.  
+var can be used for Non Denotable Type (An expression that cannot be inferred to a specific type is known as Non Denotable Type).  
+_Example:_  
+`var list = new ArrayList<String>(); // infers ArrayList<String>`  
+`var stream = list.stream();         // infers Stream<String>`  
+_Limitations_  
+Cannot use ‘var’ on variables without initialiser. var x;  
+Cannot be used for multiple variable definition.  var x = 5, y = 10;  
+Null cannot be used as an initialiser for var.          var author = null;  
+Cannot have extra array dimension brackets.       var actorArr[] = new Actor[10];  
+Poly expressions that have lambdas, method references, and array initialisers, will trigger an error.  
+var min = (a, b) -> a < b ? a : b;  
+var minimum = Math::min;  
+var nums = {1,2,3,4,5};  
 
 
-**Java 9 (Sep 2017)-**
-JShell (Java Shell or REPL – Read, Evaluate, Print Loop)
-Factory Methods for Immutable List, Set, Map and Map.Entry.
-Private methods in Interfaces.
-Java 9 Module System -> Modules, above package.
-Process API Improvements.
-Try with Resources Improvement.
-Reactive Streams.
-HTTP 2 client.
+**Java 9 (Sep 2017)**  
+JShell (Java Shell or REPL – Read, Evaluate, Print Loop).  
+Factory Methods for Immutable List, Set, Map and Map.Entry.  
+Private methods in Interfaces.  
+Java 9 Module System -> Modules, above package.  
+Process API Improvements.  
+Try with Resources Improvement.  
+Reactive Streams.  
+HTTP 2 client.  
 
-
-**Java 8 (March 2014)-** new features:
-
-Interface – Default & Static methods.
-Streams.
-Lambda expressions.
-Date & Time API.
-Options 
+**Java 8 (March 2014)**  
+Interface – Default & Static methods.  
+Streams.  
+Lambda expressions.  
+Date & Time API.  
+Options   
 
 **Interface –**
-**Default method**
+_Default method_
 You can provide method implementation by making method default, this doesn’t break implementation classes.
 Implementing class can override this method.
-**Static method**
+_Static method_
 Similar to default method but implementing class can’t override this method.
 
 **Stream**
