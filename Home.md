@@ -95,32 +95,29 @@ Stream is a data structure that is computed on-demand.
 - Consumable, there is no way to reference for future usage.
 - Supports sequential & Parallel processing
 
-**Stream used lot of Functional interfaces, important one’s are below**
-Function<T, R> -> takes one type of argument and returns another type.
-Predicate -> predicate against which elements of the stream are tested (Used to filter elements from the stream).
-Consumer -> accepts single argument & doesn’t return. It can be used to perform some action on all the elements of the stream like ex: printing.
-Supplier -> we can generate new values in the stream.
- 
-Intermediate operations (short circuiting operations) -> accepts a stream, does something, returns a new stream
-                                                                                                Produce finite stream from infinite streams.
-filter(), map(), sorted(), limit(), flatmap(), etc
+**Stream used lot of Functional interfaces, important one’s are below**.  
+Function<T, R> -> takes one type of argument and returns another type.  
+Predicate -> predicate against which elements of the stream are tested (Used to filter elements from the stream).  
+Consumer -> accepts single argument & doesn’t return. It can be used to perform some action on all the elements of the stream like ex: printing.  
+Supplier -> we can generate new values in the stream.  
+
+Intermediate operations (short circuiting operations) -> accepts a stream, does something, returns a new stream.  
+Produce finite stream from infinite streams. ex: filter(), map(), sorted(), limit(), flatmap(), etc
  
 Terminal operations -> consumes a stream, after this we can’t use stream
 forEach(), count(), reduce(), toArray(), collect().
  
  
 **Functional Interface**
-Interface with exactly one abstract method is called Functional Interface
-Annotation -> @FunctionalInterface
-Lot of functional interfaces are defined in java.util.function package
+Interface with exactly one abstract method is called Functional Interface.  
            
-**Lambda Expression** are the way through which we can visualize functional programming.
-As Java is pure OO language, we can’t have functions without objects. That’s why Java language provide support for using lambda expressions only with functional interfaces.
-We can use lambda expressions to instantiate them, this avoids using bulky anonymous class implementation.
+**Lambda Expression** are the way through which we can visualise functional programming.  
+As Java is pure OO language, we can’t have functions without objects. That’s why Java language provide support for using lambda expressions only with functional interfaces.  
+We can use lambda expressions to instantiate them, this avoids using bulky anonymous class implementation.  
 Since there is only one abstract function in the functional interfaces, there is no confusion in applying the lambda expression to the method.  
-Lambda Expressions syntax is (argument) -> (body)
+Lambda Expressions syntax is (argument) -> (body).  
 Example: Runnable r1 = () -> System.out.println("My Runnable");  
-**Advantages**
+_Advantages_
 1. Reduced lines of code
 2. Sequential and Parallel Execution Support
 3. Passing behaviours into methods
@@ -129,28 +126,26 @@ Example: Runnable r1 = () -> System.out.println("My Runnable");
 **Method and Constructor References**
 Is used to refer to a method without invoking it or to a constructor without creating new instance
  
-**Functional programming**
-Functions can be assigned to variables. IntPredicate isDivisible = index -> number % index == 0;
-Functions can be passed as parameters to another function.
-Functions can be returned from another function.
- 
- 
- 
+**Functional programming**.  
+Functions can be assigned to variables.  
+`IntPredicate isDivisible = index -> number % index == 0;`. 
+Functions can be passed as parameters to another function.  
+Functions can be returned from another function.  
+
 **Java 7 (July 2011)**
-Strings in Switch
-Binary Literals (prefix 0b) ex: int a = 0b100;
-Underscores in Numeric Literals ex: int a = 1,00,000;
-Diamond Syntax
-Try with Resource
-Catching Multiple Exceptions in a single catch block
+* Strings in Switch
+* Binary Literals (prefix 0b) ex: int a = 0b100;
+* Underscores in Numeric Literals ex: int a = 1,00,000;
+* Diamond Syntax
+* Try with Resource
+* Catching Multiple Exceptions in a single catch block
  
 **Java 5**
-Enhanced for-each loop
-VarArgs (int…)
-Annotation
-Generics
-Autoboxing and Unboxing
- 
+* Enhanced for-each loop
+* VarArgs (int…)
+* Annotation
+* Generics
+* Autoboxing and Unboxing
  
  
 Compared to FileReader, **BufferedReader** read relatively large chunks of data from a file at once and keep this data in a buffer. When you ask for the next character or line of data, it is retrieved from the buffer, which reduces the number of times that time-intensive, file-read operations are performed.
