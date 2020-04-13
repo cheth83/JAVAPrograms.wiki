@@ -128,10 +128,10 @@ Example: Runnable r1 = () -> System.out.println("My Runnable");
 
 
 **Advantages**
-Reduced lines of code
-Sequential and Parallel Execution Support
-Passing behaviours into methods
-Higher efficiency with laziness
+1. Reduced lines of code
+2. Sequential and Parallel Execution Support
+3. Passing behaviours into methods
+4. Higher efficiency with laziness
  
 **Method and Constructor References**
 Is used to refer to a method without invoking it or to a constructor without creating new instance
