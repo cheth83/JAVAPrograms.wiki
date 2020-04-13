@@ -1,15 +1,17 @@
-Java
+**Java**
 Statically typed language
  
 Java compiler (javac program), compiles the Java source code (.java files), into Java bytecodes (.class files).
 Java bytecodes are the intermediate language. It is called intermediate because it is not understandable and executable by the real computing device, the CPU, so it is an intermediate form between the source code and the CPU-executable “native” machine code.
-How program executes in JVM
-Interpreting - Executing the intermediate code directly. In other and better words, “interpreting” the intermediate code. JVM is (or more properly has) a Java language interpreter. As you know, JVM is executed by running the “java” program. These are usually slower.
-(JIT compiler) Just In Time - Just before executing the intermediate code, compiling it into the native code, and letting the CPU run the very freshly generated native code. So the compilation is Just In Time of the execution.
+
+**How program executes in JVM**
+**Interpreting** - Executing the intermediate code directly. In other and better words, “interpreting” the intermediate code. JVM is (or more properly has) a Java language interpreter. As you know, JVM is executed by running the “java” program. These are usually slower.
+**(JIT compiler) Just In Time** - Just before executing the intermediate code, compiling it into the native code, and letting the CPU run the very freshly generated native code. So the compilation is Just In Time of the execution.
 Just-in-time compilation is also known as dynamic translation.
-(AOT compiler) Ahead Of Time - Before everything, before running the program, compiling the intermediate code to the native code and letting the CPU run it from the beginning. So the compilation is before/Ahead Of execution Time.
-JVM Compilers
+**(AOT compiler) Ahead Of Time** - Before everything, before running the program, compiling the intermediate code to the native code and letting the CPU run it from the beginning. So the compilation is before/Ahead Of execution Time.
+**JVM Compilers**
 Current JIT compiler is called HotSpot. HotSpot contains two separate JIT compilers, known as C1 and C2.
+
 A Java program starts off in interpreted mode. After a bit of execution, frequently called methods are identified and compiled - first using C1 and then, if HotSpot detects an even higher number of calls, the method will be recompiled using C2. This strategy is known as "Tiered Compilation" and is the default approach taken by HotSpot.
 C2 was enormously successful but delivering diminishing returns in recent years and no major improvements have been implemented in the compiler in the last several years and code has become hard to maintain and extend
 Graal – Java based JIT complier introduced in Java 10 for experimentation.
