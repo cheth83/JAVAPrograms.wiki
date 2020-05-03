@@ -15,6 +15,6 @@ Git log -> to see all the commits done for the local repository.
 
 git pull origin master --allow-unrelated-histories -> to get GitHub repo data to local repository.  
 git remote add origin “GutHub Repo url” -> adding GitHub repo to local repository.  
-Git merge ‘branch name’ -> first you should already be in a branch (destination branch) where you want to take this merge. Changes in ‘branch name’ you have provided will be merged with the branch you are in currently.
+Git merge ‘branch name’ -> first you should already be in a branch (destination branch) where you want to take this merge. Changes in ‘branch name’ you have provided will be merged with the branch you are in currently.  
 Git rebase ‘branch name’ -> first you should already be in a branch (destination branch) where you want to take this rebase. If there are new files/modification in ‘branch name’ branch, those will be pulled in to the branch you are currently in. If there are no new files/modification, it just says branch is ‘up to date’.  
 Rebase -> pull changes from other branch and commit.
