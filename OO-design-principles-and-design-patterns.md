@@ -1,6 +1,8 @@
 
+High Cohesion.  
+Low Coupling.  
 
-**design principles**  
+**OO design principles**  
 * DRY
 * SOLID
 * YAGNI
