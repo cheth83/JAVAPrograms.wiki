@@ -1,5 +1,5 @@
 
 
-**Database versioning tools **  
+**Database versioning tools**.  
 flyway.  
 liquibase. 
