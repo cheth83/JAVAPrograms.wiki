@@ -64,8 +64,8 @@ Provide an interface for creating families of related or dependent objects witho
 **The State Pattern**  
 Allow an object to alter its behavior when its internal state changes. The object will appear to change its class.  
 
-**The compound Pattern**  
-combines two or more patterns into a solution that solves a recurring or general problem.  
+_The compound Pattern_  
+_combines two or more patterns into a solution that solves a recurring or general problem._  
 
 # Design patterns Categories  
 **Creational design patterns**  
