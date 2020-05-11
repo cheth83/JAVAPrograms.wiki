@@ -23,8 +23,8 @@ Core idea of OO Design is to achieve - **High Cohesion** and **Low Coupling** co
 * SOLID  
  Single Responsibility Principle  
  Open/Closed Principle  
- Liskov Substitution Principle  
- Interface Segregation Principle  
+ Liskov Substitution Principle - Derived types must be completely substitutable for their base types.  
+ Interface Segregation Principle - Clients should not be forced to implement unnecessary methods which they will not use.  
  Dependency Inversion Principle  
 * YAGNI
 * GRASP  
