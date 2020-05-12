@@ -7,7 +7,7 @@
   
 Core idea of OO Design is to achieve - **High Cohesion** and **Low Coupling** components/systems.  
   
-# **Design Principle**  
+# **Design Principles**  
 1. Encapsulate what varies (Identify the aspects of your application that vary and separate them from what stays the same).
 2. Favor composition over Inheritance.
 3. Program to interfaces, not implementations.
@@ -15,20 +15,15 @@ Core idea of OO Design is to achieve - **High Cohesion** and **Low Coupling** co
 5. Classes should be open for extension but closed for modification.
 6. Depend on Abstractions. Do not depend on concrete classes.
 7. Only talk to your friends.
-8. Don't call us, we'll call you.
+8. Don't call us, we'll call you. (Hollywood Principle)
 9. A class should have only one reason to change.
 
-**OO design principles that are famous**  
-* DRY (Don't Repeat Yourself)
-* SOLID  
+**SOLID**  
  Single Responsibility Principle  
  Open/Closed Principle  
  Liskov Substitution Principle - Derived types must be completely substitutable for their base types.  
  Interface Segregation Principle - Clients should not be forced to implement unnecessary methods which they will not use.  
  Dependency Inversion Principle  
-* YAGNI
-* GRASP  
-* KISS  
 
 # **Design Pattern**  
 **The Strategy Pattern**  
@@ -126,3 +121,8 @@ Defer the exact steps of an algorithm to a subclass
 12. Visitor  
 Defines a new operation to a class without change  
 
+# Software design principles that are famous  
+* DRY (Don't Repeat Yourself)
+* YAGNI
+* GRASP (General Responsibility Assignment Software Principles)  
+* KISS (Keep it Simple, Stupid)  
