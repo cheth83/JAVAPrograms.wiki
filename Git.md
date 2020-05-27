@@ -3,7 +3,7 @@ git reset --hard origin/baseline -> to overwrite local changes.
 Git push -u origin branch_name -> to push local repository changes to remote repository.  
 
 git checkout . -> to discard any changes that's done  
-git branch -d localBranchName -> delete branch locally
+git branch -d localBranchName -> delete branch locally  
 git push origin --delete remoteBranchName -> delete branch remotely  
 
 Git branch ‘branch name’ -> creates new branch.  
