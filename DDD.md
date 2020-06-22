@@ -1,0 +1,46 @@
+**Domain-Driven Design** is an approach to software development that centers the development on programming a domain model that has a rich understanding of the processes and rules of a domain.  
+At the heart of this was the idea that to develop software for a complex domain, we need to build Ubiquitous Language that embeds domain terminology into the software systems that we build.  
+The book introduced the notion of classifying objects into Entities, Value Objects, and Service Objects and identifying the concept of Aggregates.  
+A particularly important part of DDD is the notion of Strategic Design - how to organise large domains into a network of Bounded Contexts.  
+
+**Ubiquitous Language** in Domain Driven Design - the practice of building up a common, rigorous language between developers and users.  
+This language should be based on the Domain Model used in the software.  
+the language (and model) should evolve as the team's understanding of the domain grows.  
+By using the model-based language pervasively and not being satisfied until it flows, we approach a model that is complete and comprehensible, made up of simple elements that combine to express complex ideas.  
+Domain experts should object to terms or structures that are awkward or inadequate to convey domain understanding; developers should watch for ambiguity or inconsistency that will trip up design.  
+
+**Bounded Context** is a central pattern in Domain-Driven Design.  
+It is the focus of DDD's strategic design section which is all about dealing with large models and teams.  
+DDD deals with large models by dividing them into different Bounded Contexts and being explicit about their interrelationships.    
+
+DDD is about designing software based on models of the underlying domain.  
+A model acts as a UbiquitousLanguage to help communication between software developers and domain experts.   
+It also acts as the conceptual foundation for the design of the software itself - how it's broken down into objects or functions.  
+To be effective, a model needs to be unified - that is to be internally consistent so that there are no contradictions within it.  
+
+DDD divides up a large system into Bounded Contexts, each of which can have a unified model - essentially a way of structuring MultipleCanonicalModels.  
+
+Classification of the different kinds of **domain objects** that you're likely to run into:  
+* Entity  
+* Value objects  
+* Service   
+
+not to be confused with,  
+Entity is often used to represent a database table or an object that corresponds to a database table.  
+Service has the whole Service Oriented Architecture thing going on, as well as service layers in application architecture.  
+
+A **DDD aggregate** is a cluster of domain objects that can be treated as a single unit.  
+An example may be an order and its line-items, these will be separate objects, but it's useful to treat the order (together with its line items) as a single aggregate.  
+
+Other points:
+* DDD seeks to tear down the wall between business and technology.
+* DDD puts domain experts and developers on a level playing field.
+* DDD insists there should be zero translations between the domain experts, the software developers, and the software.
+* you can actually teach the business more about itself.
+* A Domain describes a business problem space.
+
+
+related:
+* Big Balls of Mud / monolith
+* conway's theory -> systems gets build up as per the organisation structures
+* inverse conway's theory for better microservice architecture -> organisation or teams should be based on how you want your system to be built.
