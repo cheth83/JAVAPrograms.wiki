@@ -21,9 +21,9 @@ To be effective, a model needs to be unified - that is to be internally consiste
 DDD divides up a large system into Bounded Contexts, each of which can have a unified model - essentially a way of structuring MultipleCanonicalModels.  
 
 Classification of the different kinds of **domain objects** that you're likely to run into:  
-* Entity  
-* Value objects  
-* Service   
+* Entity - Objects that have a distinct identity that runs through time and different representations. You also hear these called "reference objects". Entities are usually big things like Customer, Ship, Rental Agreement.   
+* Value objects - Objects that matter only as the combination of their attributes. Two value objects with the same values for all their attributes are considered equal. Values are usually little things like Date, Money, Database Query.  
+* Service - A standalone operation within the context of your domain. A Service Object collects one or more services into an object. Typically you will have only one instance of each service object type within your execution context. Services are usually accesses to external resources like Database Connection, Messaging Gateway, Repository, Product Factory.   
 
 not to be confused with,  
 Entity is often used to represent a database table or an object that corresponds to a database table.  
