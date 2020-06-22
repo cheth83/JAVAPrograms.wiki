@@ -45,4 +45,7 @@ Other points:
 related:
 * Big Balls of Mud / monolith
 * conway's theory -> systems gets build up as per the organisation structures
-* inverse conway's theory for better microservice architecture -> organisation or teams should be based on how you want your system to be built.
+* inverse conway's theory for better microservice architecture -> organisation or teams should be based on how you want your system to be built.  
+
+reference:  
+https://towardsdatascience.com/what-is-domain-driven-design-5ea1e98285e4  
