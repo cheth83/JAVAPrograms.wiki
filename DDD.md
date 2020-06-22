@@ -24,7 +24,7 @@ Domain experts should object to terms or structures that are awkward or inadequa
 
 Classification of the different kinds of **domain objects** that you're likely to run into:  
 * Entity - Objects that have a distinct identity that runs through time and different representations. You also hear these called "reference objects". Entities are usually big things like Customer, Ship, Rental Agreement.   
-* Value objects - Objects that matter only as the combination of their attributes. Two value objects with the same values for all their attributes are considered equal. Values are usually little things like Date, Money, Database Query.  
+* Value objects - Objects that matter only as the combination of their attributes. Two value objects with the same values for all their attributes are considered equal. Value Objects do not live on their own and belong to some Entity. They can be destroyed and created with ease. Entities live on and have history. Values are usually little things like Date, Money, Database Query.  
 * Service - A standalone operation within the context of your domain. A Service Object collects one or more services into an object. Typically you will have only one instance of each service object type within your execution context. Services are usually accesses to external resources like Database Connection, Messaging Gateway, Repository, Product Factory.   
 
 not to be confused with,  
