@@ -3,22 +3,24 @@ At the heart of this was the idea that to develop software for a complex domain,
 The book introduced the notion of classifying objects into Entities, Value Objects, and Service Objects and identifying the concept of Aggregates.  
 A particularly important part of DDD is the notion of Strategic Design - how to organise large domains into a network of Bounded Contexts.  
 
+**Domain** The subject area on which the application that is being developed applies. When developing an application it is always good to know the context in which it applies. Sometimes there are multiple domains in which an organisation can be active. ex: sales, transport and repairs, etc.  
+An organisation can organise itself differently for sub-domains. If you are developing an application for sales, it is best to look at it from “sales”. The language of the developed application will be aligned with the business and the application will make more sense overall.  
+
+**Bounded Context** is a central pattern/important concept in Domain-Driven Design.  
+It gives more information on how to deal with large domain models and a large organisation. To deal with a large model you can divide the model into different zones which we call a “Bounded Context”.  
+It is the focus of DDD's strategic design section which is all about dealing with large models and teams.  
+DDD deals with large models by dividing them into different Bounded Contexts and being explicit about their interrelationships.    
+DDD is about designing software based on models of the underlying domain.  
+A model acts as a UbiquitousLanguage to help communication between software developers and domain experts.   
+It also acts as the conceptual foundation for the design of the software itself - how it's broken down into objects or functions.  
+To be effective, a model needs to be unified - that is to be internally consistent so that there are no contradictions within it.  
+DDD divides up a large system into Bounded Contexts, each of which can have a unified model - essentially a way of structuring MultipleCanonicalModels.  
+
 **Ubiquitous Language** in Domain Driven Design - the practice of building up a common, rigorous language between developers and users.  
 This language should be based on the Domain Model used in the software.  
 the language (and model) should evolve as the team's understanding of the domain grows.  
 By using the model-based language pervasively and not being satisfied until it flows, we approach a model that is complete and comprehensible, made up of simple elements that combine to express complex ideas.  
 Domain experts should object to terms or structures that are awkward or inadequate to convey domain understanding; developers should watch for ambiguity or inconsistency that will trip up design.  
-
-**Bounded Context** is a central pattern in Domain-Driven Design.  
-It is the focus of DDD's strategic design section which is all about dealing with large models and teams.  
-DDD deals with large models by dividing them into different Bounded Contexts and being explicit about their interrelationships.    
-
-DDD is about designing software based on models of the underlying domain.  
-A model acts as a UbiquitousLanguage to help communication between software developers and domain experts.   
-It also acts as the conceptual foundation for the design of the software itself - how it's broken down into objects or functions.  
-To be effective, a model needs to be unified - that is to be internally consistent so that there are no contradictions within it.  
-
-DDD divides up a large system into Bounded Contexts, each of which can have a unified model - essentially a way of structuring MultipleCanonicalModels.  
 
 Classification of the different kinds of **domain objects** that you're likely to run into:  
 * Entity - Objects that have a distinct identity that runs through time and different representations. You also hear these called "reference objects". Entities are usually big things like Customer, Ship, Rental Agreement.   
