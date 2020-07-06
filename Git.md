@@ -4,6 +4,7 @@ Git push -u origin branch_name -> to push local repository changes to remote rep
 
 git checkout . -> to discard any changes that's done  
 git branch -d localBranchName -> delete branch locally  
+git branch -m old_branch_name new_branch_name -> renaming branch locally
 git push origin --delete remoteBranchName -> delete branch remotely  
 
 Git branch ‘branch name’ -> creates new branch.  
