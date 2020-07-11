@@ -34,6 +34,12 @@ Service has the whole Service Oriented Architecture thing going on, as well as s
 A **DDD aggregate** is a cluster of domain objects that can be treated as a single unit.  
 An example may be an order and its line-items, these will be separate objects, but it's useful to treat the order (together with its line items) as a single aggregate.  
 
+**Context Map** describe the contact between bounded contexts  
+* Anti-Corruption layer
+* Shared kernel
+* conformist
+* customer/supplier, etc
+
 Other points:
 * DDD seeks to tear down the wall between business and technology.
 * DDD puts domain experts and developers on a level playing field.
