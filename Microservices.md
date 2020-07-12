@@ -17,4 +17,12 @@
 
 
 **Converting monolith to micro services**  
-strangler facade pattern
+strangler facade pattern  
+
+
+**Benefits**
+* Incremental upgrades
+* Simple, decouples codebases
+* Independent deployment
+* Autonomous teams
+
