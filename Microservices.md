@@ -14,6 +14,7 @@
 **Other concepts**  
 * fault isolation
 * circuit breaker
+* BFF
 
 
 **Converting monolith to micro services**  
