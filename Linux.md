@@ -43,6 +43,15 @@ yum --enablerepo=ius-archive install git2u
 wget command: (to download file from internet)  
 wget https://github.com/git/git/archive/v2.1.2.tar.gz -O git.tar.gz  
 
+to check if any website is working or not  
+curl -Is localhost:8080 | head -n 1  
+curl -Is http://server_name:8080 | head -n 1  
+
+vi filename -> for editing the file  
+cat filename -> for reading file in read-only mode  
+
+copy folder from local machine to linux server:
+scp -r cicd/ user_name@server_name:/home/user_name/
 
 
 
