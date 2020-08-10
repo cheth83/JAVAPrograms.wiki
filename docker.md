@@ -2,7 +2,8 @@
 instructions to build docker images are in Dockerfile
 
 builds docker image (. is the path to Dockerfile)  
-docker build --tag  tag_name .  
+docker build --t name:tag .  
+(tag is optional)  
 
 to see all the images in local directory  
 docker images  
@@ -11,7 +12,7 @@ to run docker image in container
 docker run image_name  
 
 as docker run images in containers, application can't be accessed. we need to map port using -p option  
-Run container in background mode use -d option  
+Run container in background mode using -d option  
 container can be named using --name option, else docker assigns some random name  
 docker run -p 8080:80 --name container_name -d image_name  
 
@@ -33,6 +34,9 @@ docker rm container_name
 
 to see logs for a particular container  
 docker logs container_name  
+
+to execute any command in docker image in bash:
+docker exec -it container_name /bin/sh  
 
 to push docker image to docker hub/repo  
 docker push image_name  
