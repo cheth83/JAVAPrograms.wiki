@@ -15,6 +15,7 @@ as docker run images in containers, application can't be accessed. we need to ma
 Run container in background mode using -d option  
 container can be named using --name option, else docker assigns some random name  
 **docker run -p 8080:80 --name container_name -d image_name**  
+(host_port:container_port)  
 
 to remove docker image  
 docker rmi image_id  
@@ -41,11 +42,15 @@ to execute any command in docker image in bash:
 to push docker image to docker hub/repo  
 docker push image_name  
 
-to remove all dangling images at once:
+to remove all dangling images at once:  
 docker rmi $(docker images -f "dangling=true" -q)  
 
 
 **instructions to start the containers are in docker-compose.yml**  
 docker-compose up -d  
 docker-compose down  
+
+docker-compose.yml  
+ports:
+"8081:8082" (host_port:container_port)
 
