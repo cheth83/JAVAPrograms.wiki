@@ -2,7 +2,7 @@
 ### class loader - loads classes to runtime memory  
 **loading phase**
 * bootstrap class loader (jre/lib folder) - RT.jar
-* extension class loader (jre/lib/ext folder)
+* extension class loader (jre/lib/ext folder) (called platform class loader in java 11)
 * application class loader - class files
 
 command:
