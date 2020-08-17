@@ -50,10 +50,14 @@ docker container rm $(docker container ls -aq)
 
 
 **instructions to start the containers are in docker-compose.yml**  
+docker-compose pull forecast-revolution-service  
+
 docker-compose up -d  
+docker-compose up --no-deps -d app_name (as present in docker-compose.yml file)  
+
 docker-compose down  
 
-docker-compose.yml  
+**docker-compose.yml file structure**  
 ports:
 "8081:8082" (host_port:container_port)
 
