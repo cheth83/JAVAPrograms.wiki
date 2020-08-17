@@ -45,6 +45,9 @@ docker push image_name
 to remove all dangling images at once:  
 docker rmi $(docker images -f "dangling=true" -q)  
 
+to remove all running containers  
+docker container rm $(docker container ls -aq)  
+
 
 **instructions to start the containers are in docker-compose.yml**  
 docker-compose up -d  
