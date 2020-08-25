@@ -14,16 +14,18 @@ Signature - JSON Web signature, which uses the algorithm defined in the header. 
 Oauth2  
 open standard used to protect a resource known as the protected resource.  
 
-Client - entity that wants to access the protected resource.  
+Resource owner -  You! You are the owner of your identity, your data, and any actions that can be performed with your accounts.  
+Client - application that wants to access data/protected resource/perform actions on behalf of the Resource Owner.
+Authorization Server: The application that knows the Resource Owner, where the Resource Owner already has an account.  
 Resource server - entity capable of authorising access to a protected resource.  
 Token - by reference token/by value token.  
-Authorisation server - entity that can issue the token.  
-Resource owner - entity capable of authorising access to a protected resource.  
 
-Oauth2 flows  
-Authorisation code grant (ex: single sign-on like using google or face book. auth code, client id and secret, access token, refresh token)  
+Oauth2 flows/grant types  
+Authorisation code flow/grant (ex: single sign-on like using google or face book. auth code, client id and secret, access token, refresh token)  
 client credentials (server to server communication)  
-Implicit (ex: like Single Page Application which can't store username/passwords)  
+Implicit (ex: Single Page Application uses scope in token for performing operations)  
+Resource Owner Password (client takes username & password from user and send it to Oauth provider on their behalf, least secure)  
+
 
 Oauth is actually for delegated authorisation not authorisation.  
 OAuth is not Authentication . 
