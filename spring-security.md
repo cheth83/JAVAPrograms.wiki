@@ -1,0 +1,58 @@
+token  
+by reference token -> need to be authenticated with LDAP kind of system. services which are using need to make an additional call.  
+by value token -> token itself has the details/state information, so no need to make an additional call but as it has details it's risk as well if exposed as it has details in it but it can be secured using public key encryption with the provider or through the use of opaque tokens.
+
+standard token formats:  
+kerberos (used in 90's)  
+SAML (used in early 2000's)  
+JSON Web Token (used now)   
+split into 3 parts.  
+Header - algorithm used to sign with JSON web algorithm.  
+Body - JWT doesn't mandate what fields to be included in body but there are some standards which is good to use.  
+Signature - JSON Web signature, which uses the algorithm defined in the header. It's basically the signature of the header and payload.  
+
+Oauth2  
+open standard used to protect a resource known as the protected resource.  
+
+Client - entity that wants to access the protected resource.  
+Resource server - entity capable of authorising access to a protected resource.  
+Token - by reference token/by value token.  
+Authorisation server - entity that can issue the token.  
+Resource owner - entity capable of authorising access to a protected resource.  
+
+Oauth2 flows  
+Authorisation code grant (ex: single sign-on like using google or face book. auth code, client id and secret, access token, refresh token)  
+client credentials (server to server communication)  
+Implicit (ex: like Single Page Application which can't store username/passwords)  
+
+Oauth is actually for delegated authorisation not authorisation.  
+OAuth is not Authentication . 
+
+OpenID Connect (OIDC)  
+Digital Identity is a set of attributes related to an Entity  
+Entity - Human/Organisation/service  
+
+Endpoints follow a standard.  
+
+Identity Token  
+- JWT format  
+- Authentication claims:  
+  sub: Subject  
+  iss: Issuer  
+  aud: Audience (client id)  
+  exp: Expires  
+  other optional claims  
+  iat: Issued at  
+- Standard scopes  
+  openid  
+  profile  
+  Email  
+  offline access  
+  custom scopes also supported  
+- Optional Endpoints  
+WebFinder  
+Provider metadata  
+Client registration  
+Session management  
+
+
