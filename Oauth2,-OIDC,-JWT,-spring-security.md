@@ -38,7 +38,9 @@ OpenID Connect enables scenarios where one login can be used across multiple app
 The OpenID Connect flow looks the same as OAuth. The only differences are, in the initial request, a specific scope of openid is used, and in the final exchange the Client receives both an Access Token and an ID Token. The data inside the ID Token are called claims.  
 With OIDC, there’s also a standard way the Client can request additional identity information from the Authorization Server, such as their email address, using the Access Token.
 
-An ID Token is a JWT
+An ID Token is a JWT  
+https://developer.okta.com/blog/2019/10/21/illustrated-guide-to-oauth-and-oidc
+
 JWT format  
 - Authentication claims:  
   sub: Subject  
