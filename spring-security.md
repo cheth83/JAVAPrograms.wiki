@@ -30,14 +30,16 @@ Implicit (ex: Single Page Application uses scope in token for performing operati
 Resource Owner Password (client takes username & password from user and send it to Oauth provider on their behalf, least secure)  
 
 
-OpenID Connect (OIDC)  
-Digital Identity is a set of attributes related to an Entity  
-Entity - Human/Organisation/service  
+**OpenID Connect (OIDC)**  
+OAuth 2.0 is designed only for authorization, for granting access to data and features from one application to another. OpenID Connect (OIDC) is a thin layer that sits on top of OAuth 2.0 that adds login and profile information about the person who is logged in. Establishing a login session is often referred to as authentication, and information about the person logged in (i.e. the Resource Owner) is called identity. When an Authorization Server supports OIDC, it is sometimes called an identity provider, since it provides information about the Resource Owner back to the Client.  
 
-Endpoints follow a standard.  
+OpenID Connect enables scenarios where one login can be used across multiple applications, also known as single sign-on (SSO). For example, an application could support SSO with social networking services such as Facebook or Twitter so that users can choose to leverage a login they already have and are comfortable using.  
 
-Identity Token  
-- JWT format  
+The OpenID Connect flow looks the same as OAuth. The only differences are, in the initial request, a specific scope of openid is used, and in the final exchange the Client receives both an Access Token and an ID Token. The data inside the ID Token are called claims.  
+With OIDC, there’s also a standard way the Client can request additional identity information from the Authorization Server, such as their email address, using the Access Token.
+
+An ID Token is a JWT
+JWT format  
 - Authentication claims:  
   sub: Subject  
   iss: Issuer  
