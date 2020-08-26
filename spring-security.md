@@ -13,22 +13,22 @@ Signature - JSON Web signature, which uses the algorithm defined in the header. 
 
 Oauth2  
 open standard used to protect a resource known as the protected resource.  
+OAuth 2.0 is a security standard where you give one application permission to access your data in another application. The steps to grant permission, or consent, are often referred to as authorization or even delegated authorization. You authorize one application to access your data, or use features in another application on your behalf, without giving them your password.  
+
 
 Resource owner -  You! You are the owner of your identity, your data, and any actions that can be performed with your accounts.  
 Client - application that wants to access data/protected resource/perform actions on behalf of the Resource Owner.
 Authorization Server: The application that knows the Resource Owner, where the Resource Owner already has an account.  
 Resource server - entity capable of authorising access to a protected resource.  
 Token - by reference token/by value token.  
+Scope: These are the granular permissions the Client wants, such as access to data or to perform actions.  
 
 Oauth2 flows/grant types  
-Authorisation code flow/grant (ex: single sign-on like using google or face book. auth code, client id and secret, access token, refresh token)  
+Authorisation code flow/grant (ex: single sign-on like using google or facebook. client id, redirect URI, SCOPE -> user to grant permission ->  auth code -> auth code, client id, client secret -> access token, refresh token -> access token -> contacts, etc as defined in scope)  
 client credentials (server to server communication)  
 Implicit (ex: Single Page Application uses scope in token for performing operations)  
 Resource Owner Password (client takes username & password from user and send it to Oauth provider on their behalf, least secure)  
 
-
-Oauth is actually for delegated authorisation not authorisation.  
-OAuth is not Authentication . 
 
 OpenID Connect (OIDC)  
 Digital Identity is a set of attributes related to an Entity  
