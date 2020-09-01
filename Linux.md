@@ -50,8 +50,22 @@ curl -Is http://server_name:8080 | head -n 1
 vi filename -> for editing the file  
 cat filename -> for reading file in read-only mode  
 
-copy folder from local machine to linux server:
-scp -r cicd/ user_name@server_name:/home/user_name/
+copy folder from local machine to linux server:  
+scp -r cicd/ user_name@server_name:/home/user_name/  
 
+**ls -alrt/ll command header info:**  
+`[svc-fr@tpc003410 azure-agent]$ ls -alrt`  
+`total 80`  
+`-rwxrwxrwx  1 svc-fr svc-fr  2014 Aug  3 05:54 run.sh`  
+`-rwxrwxrwx  1 svc-fr svc-fr   734 Aug  3 05:54 env.sh`  
+`-rwxrwxrwx  1 svc-fr svc-fr  2863 Aug  3 05:54 config.sh`  
+`drwxrwxrwx  6 svc-fr svc-fr    63 Aug  3 05:55 externals`  
+1. indicates file type(d for DIR, - for Files, l for links) and access details for UGO (User Group Others aka file permission).  
+2. Number of links , the number of names there are for the file. Generally an ordinary file will only have one link, but a directory will have more, because you can refer to it as dirname, dirname/, etc. 
+3. File/directory owner  
+4. File/directory group  
+5. Size of the file and Dir  
+6. Date of the file/DIR created  
+7. File/Directory name  
 
 
