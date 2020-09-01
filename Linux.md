@@ -68,4 +68,33 @@ scp -r cicd/ user_name@server_name:/home/user_name/
 6. Date of the file/DIR created  
 7. File/Directory name  
 
+**File permissions**  
+File control mechanism - Classes and Permissions.  
+Classes determines who can access the file - each 3 letters indicates owner, group and others permissions.  
+Permissions determines the kind of action the user can do to the file - r/w/x indicates the permission for each type of user w.r.t numbers:  
+0 – no permission  
+1 – execute  
+2 – write  
+3 – write and execute  
+4 – read  
+5 – read and execute  
+6 – read and write  
+7 – read, write, and execute  
+
+Command to change file permission: **chmod 775 file-name**  
+1st 7 indicates user has all the permission,  
+2nd 7 indicates group has all the permission,  
+3rd 5 indicates other has read and execute permission.  
+it can also be executed like below:  
+**chmod u+x file-name** -> execute permission to user  
+chmod g+x file-name -> execute permission to group  
+chmod o+x file-name -> execute permission to other  
+chmod o+x or +x file-name -> execute permission for all user types  
+
+to change ownership of the file/directory:  
+**chown -R account-name-or-user-name file-or-directory**  
+
+to change group ownership of the file/directory:  
+**chgrp group-name file-or-directory**  
+
 
