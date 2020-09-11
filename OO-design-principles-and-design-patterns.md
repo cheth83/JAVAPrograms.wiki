@@ -19,11 +19,14 @@ Core idea of OO Design is to achieve - **High Cohesion** and **Low Coupling** co
 9. A class should have only one reason to change.
 
 **SOLID**  
- Single Responsibility Principle  
- Open/Closed Principle  
- Liskov Substitution Principle - Derived types must be completely substitutable for their base types.  
- Interface Segregation Principle - Clients should not be forced to implement unnecessary methods which they will not use.  
- Dependency Inversion Principle  
+Single Responsibility Principle  
+* a class should have one and only one reason to change
+* only one actor should change it
+ 
+Open/Closed Principle  
+Liskov Substitution Principle - Derived types must be completely substitutable for their base types.  
+Interface Segregation Principle - Clients should not be forced to implement unnecessary methods which they will not use.  
+Dependency Inversion Principle  
 
 # **Design Pattern**  
 **The Strategy Pattern**  
