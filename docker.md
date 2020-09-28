@@ -1,5 +1,4 @@
-
-instructions to build docker images are in Dockerfile
+### instructions to build docker images are in Dockerfile
 
 builds docker image (. is the path to Dockerfile)  
 **docker build -t name:tag .**  
@@ -36,9 +35,6 @@ docker rm container_name
 to see logs for a particular container  
 docker logs container_name  
 
-to execute any command in docker image in bash:  
-**docker exec -it container_name /bin/sh**  
-
 to push docker image to docker hub/repo  
 docker push image_name  
 
@@ -48,8 +44,13 @@ docker rmi $(docker images -f "dangling=true" -q)
 to remove all running containers  
 docker container rm $(docker container ls -aq)  
 
+to execute any shell command in running docker container:  
+**docker exec -it container_name /bin/sh**  
 
-**instructions to start the containers are in docker-compose.yml**  
+below command starts container, opens shell (you can execute command) and on exiting, container will be removed:  
+**docker run --rm -it --entrypoint=/bin/sh 885ee099bd02**
+
+### instructions to start the containers are in docker-compose.yml
 docker-compose pull forecast-revolution-service  
 
 docker-compose up -d  
