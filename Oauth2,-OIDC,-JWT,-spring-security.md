@@ -1,3 +1,5 @@
+Authentication answers the question - "Who you are?", whereas authorisation is about - "What you can do?".  
+
 **token**  
 by reference token -> need to be authenticated with LDAP kind of system. services which are using need to make an additional call.  
 by value token -> token itself has the details/state information, so no need to make an additional call but as it has details it's risk as well if exposed as it has details in it but it can be secured using public key encryption with the provider or through the use of opaque tokens.
