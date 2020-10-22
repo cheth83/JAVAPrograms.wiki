@@ -97,4 +97,5 @@ to change ownership of the file/directory:
 to change group ownership of the file/directory:  
 **chgrp group-name file-or-directory**  
 
-
+to know when server was rebooted/restarted last:  
+last reboot
