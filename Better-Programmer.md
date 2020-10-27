@@ -18,6 +18,6 @@ Presentation -
 Interaction with product owner  
 business value  
 Conflict management  
-Personal dev - 7 habits of highly successful people  
+Personal dev - 7 habits of highly effective people  
 
 
