@@ -26,10 +26,10 @@ Token - by reference token/by value token.
 Scope: These are the granular permissions the Client wants, such as access to data or to perform actions.  
 
 **Oauth2 flows/grant types**  
-Authorisation code flow/grant (ex: single sign-on like using google or facebook. client id, redirect URI, SCOPE -> user to grant permission ->  auth code -> auth code, client id, client secret -> access token, refresh token -> access token -> contacts, etc as defined in scope)  
-client credentials (server to server communication)  
-Implicit (ex: Single Page Application uses scope in token for performing operations)  
-Resource Owner Password (client takes username & password from user and send it to Oauth provider on their behalf, least secure)  
+1. Explicit/Authorisation code flow/grant (ex: single sign-on like using google or facebook. client id, redirect URI, SCOPE -> user to grant permission ->  auth code -> auth code, client id, client secret -> access token, refresh token -> access token -> contacts, etc as defined in scope)  
+2. client credentials (server to server communication)  
+3. Implicit (ex: Single Page Application uses scope in token for performing operations)  
+4. Resource Owner Password (client takes username & password from user and send it to Oauth provider on their behalf, least secure)  
 
 
 **OpenID Connect (OIDC)**  
