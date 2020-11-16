@@ -14,8 +14,9 @@ Core idea of OO Design is to achieve - **High Cohesion** and **Low Coupling** co
 4. Strive for loosely coupled designs between objects that interact.
 5. Classes should be open for extension but closed for modification.
 6. Depend on Abstractions. Do not depend on concrete classes.
-7. Only talk to your friends.
-8. Don't call us, we'll call you. (Hollywood Principle)
+7. Only talk to your friends, don’t talk to strangers - Demeter’s Law or Law of Least Knowledge.
+8. Don't call us, we'll call you. (Hollywood Principle).  
+It means that high level modules should call the low level modules. Opposite of this is not true. By following this principle, our code tends to be loosely coupled. Loosely coupled code means that we don’t have unnecessary references to other classes or objects. It helps in maintainability of the software. Hollywood Principle can easily be implemented using events or callbacks. Observer Pattern is a well known example that implements Hollywood Principle.
 9. A class should have only one reason to change.
 
 **SOLID**  
