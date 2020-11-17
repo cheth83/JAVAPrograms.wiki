@@ -70,4 +70,24 @@ Provider metadata
 Client registration  
 Session management  
 
+**What is federated identity management?**  
+Federated identity management lets you share digital IDs with trusted partners. It’s an authentication-sharing mechanism that allows users to employ the same user name, password or other ID to gain access to more than one network.  
+Single sign-on (SSO) is an important part of federated ID management. A single sign-on standard lets people who verify their identity on one network, website or app carry over that authenticated status when moving to another. The model works only among cooperating organizations—known as trusted partners—that essentially vouch for each other’s users.  
 
+**Identity and access management** (IAM) is a collective term that covers products, processes, and policies used to manage user identities and regulate user access within an organization.  
+“**Users**” could be employees, partners, suppliers, contractors, or customers. Furthermore, employees can be further segmented based on their roles.  
+“**Access**” refers to actions permitted to be done by a user (like view, create, or change a file).  
+
+**Data at Rest**  
+application should encrypt sensitive data before storing it in the database.  
+You can also encrypt database and also secure database server with firewall or other encryption methods.  
+ 
+**Data in Transit**  
+For data transfer in web interface, web traffic should be transmitted over SSL (Secure Sockets Layer) using strong security protocol like TSL (Transport Layer Security). The best (and easiest) way to implement TLS security and implement the encryption in-transit for any website is by obtaining a SSL/TLS HTTPS certificate.  
+Any data transmitted over e-mail  should be secured using cryptographically strong email encryption tools such as S/MIME or PGP.  
+For non-web transmission, network level encryption use IPSec or SSH tunneling.
+
+**Encryption**  
+**symmetric encryption / Private key encryption**  - both sender & receiver share a key and encrypt/decrypt using that same key. If someone has the key, they can open/decrypt the message.  
+**asymmetric encryption / Public key encryption** - host server send public key to sender to encrypt the message using that public key and host will decrypt the message using private key. Only host knows private key, hence no other person can decrypt the message except for host and the message can be decrypted only using that private key.  
+Most encrypted protocols include a **hashing algorithm** to ensure data is not altered in transit. This can also help defeat man-in-the-middle attacks, as the act of decrypting and re-encrypting data allows an attacker to alter the signature but not change the key data.  
