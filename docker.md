@@ -9,6 +9,10 @@ If 2 applications wants to use different versions of S/W, it's easy to change in
 Virtual machines are large (gigabytes), each one containing a full operating system. Portability of VMs is limited.  
 
 
+**Docker Compose** provides a way to orchestrate multiple containers that work together. Examples include a service that processes requests and a front-end web site, or a service that uses a supporting function such as a Redis cache.  
+Configuration settings such as volume mounts for the container, port mappings, and environment variables can be declared in the docker-compose YML files.  
+
+
 ### instructions to build docker images are in Dockerfile
 
 builds docker image (. is the path to Dockerfile)  
