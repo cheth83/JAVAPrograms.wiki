@@ -5,6 +5,7 @@ Containers are a standardized unit of software that allows developers to isolate
 You can run your Docker container on any OS-compatible host (Linux or Windows) that has the Docker runtime installed.  
 Docker containers are small (megabytes), and use far less memory than VM's & thus saves IT cost. They start instantly.  
 If 2 applications wants to use different versions of S/W, it's easy to change in containers and run in same server.  
+In Docker image, I can include other dependent S/W as well like appD app agent.
 
 Virtual machines are large (gigabytes), each one containing a full operating system. Portability of VMs is limited.  
 
