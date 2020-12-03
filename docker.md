@@ -4,6 +4,7 @@ Docker isolate a single application and its dependencies — all of the external
 Containers are a standardized unit of software that allows developers to isolate their app from its environment, solving the “it works on my machine” headache.  
 You can run your Docker container on any OS-compatible host (Linux or Windows) that has the Docker runtime installed.  
 Docker containers are small (megabytes), and use far less memory than VM's & thus saves IT cost. They start instantly.  
+If 2 applications wants to use different versions of S/W, it's easy to change in containers and run in same server.  
 
 Virtual machines are large (gigabytes), each one containing a full operating system. Portability of VMs is limited.  
 
