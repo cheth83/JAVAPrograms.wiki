@@ -1,3 +1,13 @@
+### Why Docker
+Docker provides benefits like encapsulation, isolation, portability, and control of the application.  
+Docker isolate a single application and its dependencies — all of the external software libraries the app requires to run — both from the underlying operating system and from other containers. All of the containerized apps share a single, common operating system (either Linux or Windows), but they are compartmentalized from one another and from the system at large.  
+Containers are a standardized unit of software that allows developers to isolate their app from its environment, solving the “it works on my machine” headache.  
+You can run your Docker container on any OS-compatible host (Linux or Windows) that has the Docker runtime installed.  
+Docker containers are small (megabytes), and use far less memory than VM's & thus saves IT cost. They start instantly.  
+
+Virtual machines are large (gigabytes), each one containing a full operating system. Portability of VMs is limited.  
+
+
 ### instructions to build docker images are in Dockerfile
 
 builds docker image (. is the path to Dockerfile)  
