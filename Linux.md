@@ -108,7 +108,7 @@ If we want to save command's output to a file,
 `2 > error.log` -> write errors to error.log file.  
 `1 >> output.log` -> if output.log already exits, output will be amended to output.log file.  
 `linux_command 2 >> error.log 1 >> output.log` -> error will be amended to error.log file and output will be written to output.log  
-`1 >> /dev/null` -> /dev/null means output will be ignored.  
+`1 >> /dev/null` -> /dev/null means output will be ignored. /dev/null is called null device or also called as blackhole or bit-bucket, anything you write to it will be ignored and EOF will returned.  
 `> /dev/null` -> STDOUT is default if nothing is given. here STDOUT is written to /dev/null.  
 `&>/dev/null` -> STGDOUT & STDERR will be written to /dev/null.  
 `linux_command &` -> if & is at the end, command will be executed in the background.  
