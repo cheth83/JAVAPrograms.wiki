@@ -89,7 +89,7 @@ it can also be executed like below:
 **chmod u+x file-name** -> execute permission to user  
 chmod g+x file-name -> execute permission to group  
 chmod o+x file-name -> execute permission to other  
-chmod o+x or +x file-name -> execute permission for all user types  
+chmod a+x or +x file-name -> execute permission for all user types  
 
 to change ownership of the file/directory:  
 **chown -R account-name-or-user-name file-or-directory**  
@@ -97,5 +97,20 @@ to change ownership of the file/directory:
 to change group ownership of the file/directory:  
 **chgrp group-name file-or-directory**  
 
-to know when server was rebooted/restarted last:  
-last reboot
+`last reboot` -> to know when server was rebooted/restarted last.  
+
+**Writing Linux command output to a file**  
+STDIN - 0  
+STDOUT - 1  
+STDERR - 2  
+If we want to save command's output to a file,  
+`1 > output.log` -> creates output.log file & writes output to it.  
+`2 > error.log` -> write errors to error.log file.  
+`1 >> output.log` -> if output.log already exits, output will be amended to output.log file.  
+`linux_command 2 >> error.log 1 >> output.log` -> error will be amended to error.log file and output will be written to output.log  
+`1 >> /dev/null` -> /dev/null means output will be ignored.  
+`> /dev/null` -> STDOUT is default if nothing is given. here STDOUT is written to /dev/null.  
+`&>/dev/null` -> STGDOUT & STDERR will be written to /dev/null.  
+`linux_command &` -> if & is at the end, command will be executed in the background.  
+`nohup linux_command` -> command will keep executing if user is logged out as well.  
+
