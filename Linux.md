@@ -47,13 +47,19 @@ to check if any website is working or not
 curl -Is localhost:8080 | head -n 1  
 curl -Is http://server_name:8080 | head -n 1  
 
-vi filename -> for editing the file  
-cat filename -> for reading file in read-only mode  
+`cat filename` -> for reading file in read-only mode  
+`vi filename` -> for editing the file  
+ `/text` -> for finding text  
+ `n` -> for finding next occurence  
+ `:q!` -> exit without saving  
+ `:wq!` -> exit with saving  
+ `Shift + g` -> to go the end  
+ `i` -> for insert  
 
 copy folder from local machine to linux server:  
 scp -r cicd/ user_name@server_name:/home/user_name/  
 
-**ls -alrt/ll command header info:**  
+**ls -alrt (sorted by datetime)/ll command header info:**  
 `[svc-fr@tpc003410 azure-agent]$ ls -alrt`  
 `total 80`  
 `-rwxrwxrwx  1 svc-fr svc-fr  2014 Aug  3 05:54 run.sh`  
@@ -113,4 +119,16 @@ If we want to save command's output to a file,
 `&>/dev/null` -> STGDOUT & STDERR will be written to /dev/null.  
 `linux_command &` -> if & is at the end, command will be executed in the background.  
 `nohup linux_command` -> command will keep executing if user is logged out as well.  
+
+
+### Debug tools
+`jstack -l <pid> > jstack.out` To Take A Thread Dump When You Suspect Deadlocks Or When Server Is Stuck.  
+`jmap -dump:live,format=b,file=/tmp/heapdump.hprof <pid>` To Take A Heap Dump For Analysis When Memory Utilisation Is Very High.  
+`jhat -J-Xmx2g -port 7001 /tmp/heapdump.hprof` To Analyse Heap Dump Run JHAT server on port 7001  
+`http://server_name:7001` -> To Access JHAT Server  
+
+`ps -ef | grep java` to list all process with details.    
+`ls -ld /proc/pid` to check from how long process is running  
+`lsof -i:8082` to see process and if it's active and listening  
+ 
 
