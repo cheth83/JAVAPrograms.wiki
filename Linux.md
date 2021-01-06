@@ -49,12 +49,12 @@ curl -Is http://server_name:8080 | head -n 1
 
 `cat filename` -> for reading file in read-only mode  
 `vi filename` -> for editing the file  
- `/text` -> for finding text  
- `n` -> for finding next occurence  
- `:q!` -> exit without saving  
- `:wq!` -> exit with saving  
- `Shift + g` -> to go the end  
- `i` -> for insert  
+&nbsp;`/text` -> for finding text  
+&nbsp;`n` -> for finding next occurence  
+&nbsp;`:q!` -> exit without saving  
+&nbsp;`:wq!` -> exit with saving  
+&nbsp;`Shift + g` -> to go the end  
+&nbsp;`i` -> for insert  
 
 copy folder from local machine to linux server:  
 scp -r cicd/ user_name@server_name:/home/user_name/  
