@@ -130,5 +130,18 @@ If we want to save command's output to a file,
 `ps -ef | grep java` to list all process with details.    
 `ls -ld /proc/pid` to check from how long process is running  
 `lsof -i:8082` to see process and if it's active and listening  
- 
+
+
+### systemd & systemctl
+The fundamental purpose of an **init system** is to initialize the components that must be started after the Linux kernel is booted (traditionally known as “userland” components). The init system is also used to manage services and daemons for the server at any point while the system is running.  
+
+**systemd is an init system and system manager** in many Linux distro.  
+**systemctl** command - is the central management tool for controlling the init systems.
+ex:
+`sudo systemctl enable docker`  
+`sudo systemctl start docker`  
+`sudo systemctl stop docker`  
+`sudo systemctl status docker`  
+
+systemctl operates mainly with the core systemd process, but there are other components as well like log management (`journald/journalctl`) and user sessions (`logind/loginctl`) are handled by separate daemons and management utilities.
 
