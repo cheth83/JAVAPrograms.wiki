@@ -64,17 +64,20 @@ to execute any shell command in running docker container:
 **docker exec -it container_name /bin/sh**  
 
 below command starts container, opens shell (you can execute command) and on exiting, container will be removed:  
-**docker run --rm -it --entrypoint=/bin/sh 885ee099bd02**
+**`docker run --rm -it --entrypoint=/bin/sh 885ee099bd02`**
 
 ### instructions to start the containers are in docker-compose.yml
-docker-compose pull forecast-revolution-service  
-
-docker-compose up -d  
-docker-compose up --no-deps -d app_name (as present in docker-compose.yml file)  
-
-docker-compose down  
+`docker-compose pull forecast-revolution-service`  
+`docker-compose up -d` (run all containers mentioned in docker-compose.yml file)  
+`docker-compose up --no-deps -d app_name` (as present in docker-compose.yml file)  
+`docker-compose down`  
 
 **docker-compose.yml file structure**  
 ports:
-"8081:8082" (host_port:container_port)
+"8081:8082" (host_port:container_port)  
+
+copy files from container to host:  
+**docker cp** container_id_or_name:/path_to_file_or_dir /host path  
+ex: `docker cp f634f0239f7a:/app/appdynamics-app-agent/ver20.8.0.30686/logs .`  
+
 
