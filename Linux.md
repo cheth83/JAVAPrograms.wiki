@@ -129,6 +129,7 @@ If we want to save command's output to a file,
 
 `ps -ef | grep java` to list all process with details.    
 `ls -ld /proc/pid` to check from how long process is running  
+`lsof -i -P -n | grep LISTEN` to see all open/active ports  
 `lsof -i:8082` to see process and if it's active and listening  
 
 
