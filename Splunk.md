@@ -1,5 +1,5 @@
 
-in search result, fields are displayed in the left column.  
+**fields** - in search result, fields are displayed in the left column.  
 if we want to limit those fields: `| fields field_names`  
 if we don't want a particular field to be displayed: `| fields - field_names`  
 
