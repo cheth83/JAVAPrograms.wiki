@@ -16,7 +16,7 @@ Configuration settings such as volume mounts for the container, port mappings, a
 
 ### instructions to build docker images are in Dockerfile
 
-`**docker build --build-arg varName=value -t name:tag .**` builds docker image. (. is the path to Dockerfile). (arg & tag are optional)  
+`docker build --build-arg varName=value -t name:tag .` builds docker image. (. is the path to Dockerfile). (arg & tag are optional)  
 
 `docker images` to see all the images in local directory    
 
