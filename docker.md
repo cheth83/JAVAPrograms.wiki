@@ -16,15 +16,12 @@ Configuration settings such as volume mounts for the container, port mappings, a
 
 ### instructions to build docker images are in Dockerfile
 
-builds docker image (. is the path to Dockerfile)  
-**docker build -t name:tag .**  
-(tag is optional)  
+`**docker build --build-arg varName=value -t name:tag .**` builds docker image. (. is the path to Dockerfile). (arg & tag are optional)  
 
-to see all the images in local directory  
-docker images  
+`docker images` to see all the images in local directory    
 
-to run docker image in container  
-docker run image_name  
+`docker run image_name` to run docker image in container  
+  
 
 as docker run images in containers, application can't be accessed. we need to map port using -p option  
 Run container in background mode using -d option  
