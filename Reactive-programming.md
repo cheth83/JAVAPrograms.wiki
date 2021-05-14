@@ -1,11 +1,21 @@
 ### The Reactive Manifesto  
 **Reactive systems** are Responsive, Resilient, Elastic & Message Driven.  
-Systems built as Reactive Systems are more flexible, loosely-coupled and scalable. This makes them easier to develop and amenable to change. They are significantly more tolerant of failure and when failure does occur they meet it with elegance rather than disaster. Reactive Systems are highly responsive, giving users effective interactive feedback.  
+Systems built as Reactive Systems are more flexible, loosely-coupled and scalable. This makes them easier to develop and amenable to change. They are significantly more tolerant of failure & for unpredictable load and when failure does occur they meet it with elegance rather than disaster. Reactive Systems are highly responsive, giving users effective interactive feedback.  
 
-**Reactive programming** is a programming paradigm that deals with asynchronous data streams (sequences of events) and the specific propagation of change, which means it implements modifications to the execution environment (context) in a certain order.  
+**Reactive programming** is a programming paradigm where the focus is on developing asynchronous and non-blocking components. The core of reactive programming is a data stream that we can observe and react to, even apply back pressure as well. This leads to non-blocking execution and hence to better scalability with fewer threads of execution.  
+reactive programming is an important step towards realizing a reactive system, but it's not everything!   
+
+**Reactive Streams** is a community initiative (2013) to provide a standard for asynchronous stream processing with non-blocking backpressure. The objective here was to define a set of interfaces, methods, and protocols that can describe the necessary operations and entities.  
+Since then, several implementations in multiple programming languages have emerged which conforms to the reactive streams specification. These include Akka Streams, Ratpack, and Vert.x to name a few.  
+
+One of the initial objectives behind the reactive streams was to be eventually included as an official Java standard library.  As a result, the reactive streams specification is semantically equivalent to the **Java Flow library**, introduced in Java 9.  
+Popular frameworks to use for reactive programming in Java  
+**RxJava** Reactive Extensions, Popularly known as ReactiveX, provide API for asynchronous programming with Observable streams. These are available for multiple programming languages and platforms, for Java it's known as RxJava.  
+**Project Reactor** reactive library, grounds-up based on the reactive streams specification, targetted towards building non-blocking applications on the JVM. It also happens to be the foundation of the reactive stack in the Spring ecosystem for Spring Webflux framework.  
+
 **specific propagation of change** - John orders pizza, phones Bob, invites him to come, heads home, and gets his pizza delivered. But this time, he waits until Bob comes and only after that he turns the movie on. This is what the reactive approach is about. You wait till all async actions (changes) are completed and then proceed with further actions.  
 
-### Java support to build Reactive system  
+### Java history for building Async or Reactive systems  
 **Runnable** introduced in Java 1. When Runnable is executed, execution happens in separate thread. When execution is completed, thread is killed. To implement Runnable, implement run method of Runnable interface, pass implemented class to Thread and call start() method of Thread.  
 `public class MyRunnableTask implements Runnable {`  
      `public void run() {`  
@@ -39,7 +49,3 @@ with CompletableFuture, you can make your call Async, write code in functional p
  `.thenAccept(() -> operation()) or  .thenCompose(() -> operation())` chaining operations  
 
 
-
-
-RxJava
-Spring Reactor
