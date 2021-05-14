@@ -1,6 +1,10 @@
 ### The Reactive Manifesto  
-**Reactive systems** are Responsive, Resilient, Elastic & Message Driven.  
-Systems built as Reactive Systems are more flexible, loosely-coupled and scalable. This makes them easier to develop and amenable to change. They are significantly more tolerant of failure & for unpredictable load and when failure does occur they meet it with elegance rather than disaster. Reactive Systems are highly responsive, giving users effective interactive feedback.  
+**Responsive**: A reactive system should provide a rapid and consistent response time and hence a consistent quality of service.  
+**Resilient**: A reactive system should remain responsive in case of random failures through replication and isolation.  
+**Elastic**: Such a system should remain responsive under unpredictable workloads through cost-effective scalability.  
+**Message-Driven**: It should rely on asynchronous message passing between system components.  
+
+Systems built as **Reactive Systems** are more flexible, loosely-coupled and scalable. This makes them easier to develop and amenable to change. They are significantly more tolerant of failure & for unpredictable load and when failure does occur they meet it with elegance rather than disaster. Reactive Systems are highly responsive, giving users effective interactive feedback.  
 
 **Reactive programming** is a programming paradigm where the focus is on developing asynchronous and non-blocking components. The core of reactive programming is a data stream that we can observe and react to, even apply back pressure as well. This leads to non-blocking execution and hence to better scalability with fewer threads of execution.  
 reactive programming is an important step towards realizing a reactive system, but it's not everything!   
@@ -47,5 +51,10 @@ with CompletableFuture, you can make your call Async, write code in functional p
  `.thenApply(() -> operation())`  
  `.thenApply(() -> operation())`  
  `.thenAccept(() -> operation()) or  .thenCompose(() -> operation())` chaining operations  
+
+### Spring WebFlux
+**Why Reactive framework like Spring WebFlux?**  
+Blocking calls in any program often result in critical resources just waiting for things to happen. These include database calls, calls to web services, and file system calls. If we can free up threads of execution from this waiting and provide a mechanism to circle back once results are available, it will yield much better resource utilization.  
+This is what adopting the reactive programming paradigm does for us. While it's possible to switch over to a reactive library for many of these calls, it may not be possible for everything. Spring WebFlux provides reactive framework - non-blocking code with backpressure. It leverages the Reactor as its reactive library, WebClient for performing HTTP requests, Reactor Netty as Servlet container or server or HTTP client library & reactive spring data libraries for DB calls.  
 
 
