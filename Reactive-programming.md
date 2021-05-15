@@ -22,7 +22,7 @@ One of the initial objectives behind the reactive streams was to be eventually i
 
 Popular frameworks to use for reactive programming in Java  
 **RxJava** Reactive Extensions, Popularly known as ReactiveX, provide API for asynchronous programming with Observable streams. These are available for multiple programming languages and platforms, for Java it's known as RxJava.  
-RxJava supports Reactive Streams since version 2.x with its Flowable base class (which implements Flow API), but it's a more significant set than Reactive Streams with several base classes like Flowable, Observable, Single, Maybe, Completable.  
+RxJava supports Reactive Streams since version 2.x with its Flowable base class (which implements Flow API), but it's a more significant set than Reactive Streams with several base classe publishers like Flowable, Observable, Single, Maybe, Completable.  
 **Observable** -> don't support backpressure. We should use it for sources that we merely consume and can't influence.  
 **Flowable** -> backpressure-aware sources can be created.  
 **Flowable BackpressureStrategy**  
@@ -32,7 +32,24 @@ RxJava supports Reactive Streams since version 2.x with its Flowable base class 
 `BackpressureStrategy.ERROR` backpressure won't occur.  
 `BackpressureStrategy.MISSING` source will push elements without discarding or buffering.  
 
-**Project Reactor** reactive library, grounds-up based on the reactive streams specification, targetted towards building non-blocking applications on the JVM. It also happens to be the foundation of the reactive stack in the Spring ecosystem for Spring Webflux framework.  
+**Reactor** reactive library, grounds-up based on the reactive streams specification, targeted towards building non-blocking applications on the JVM. It also happens to be the foundation of the reactive stack in the Spring ecosystem for Spring Webflux framework.  
+Like Observable & Flowable in RxJava, reactor has Flux & Mono publishers.  
+**Flux** is a Publisher that can emit 0 to N elements  
+**Mono** can emit 0 to 1 element  
+Note that nothing happens until a `Subscriber` actually subscribes to a `Publisher`.  
+`Flux<String> fluxColors = Flux.just("red", "green", "blue");`  
+`fluxColors.map(color -> color.charAt(0)).subscribe(System.out::println);`  
+
+Similar kind of **Operators** are provided for RxJava, Reactor to create or to chain and perform other operations.  
+**Creating a new sequence**	just, fromArray, fromIterable, fromStream, fromObservable  
+**Transforming an existing sequence**	map, flatMap, startWith, concatWith  
+**Peeking into a sequence**	doOnNext, doOnComplete, doOnError, doOnCancel  
+**Filtering a sequence**	filter, ignoreElements, distinct, elementAt, takeLast  
+**Handling errors**	onErrorReturn, onErrorResume, retry  
+**Working with time**	elapsed, interval, timestamp, timeout, timer  
+**Going back to the synchronous world**	block/blockingSingle, blockFirst/blockingFirst, blockLast/blockingLast, toIterable/blockingIterable
+Multicasting a Flux to several Subscribers	publish, cache, replay
+
 
 **Use case that better suits for reactive implementation (propagation of change)** - John orders pizza, phones Bob, invites him to come, heads home, and gets his pizza delivered. But this time, he waits until Bob comes and only after that he turns the movie on. This is what the reactive approach is about. You wait till all async actions (changes) are completed and then proceed with further actions.  
 
@@ -52,21 +69,32 @@ This is what adopting the reactive programming paradigm does for us. While it's 
          `// do stuff here`  
      `}`  
 `}`  
+or in Java 8 way,  
+`Runnable MyRunnableTask = () -> {`  
+ `// do stuff here`  
+`};`   
+
 `Thread t = new Thread(new MyRunnableTask());`  
 `t.start();`    
 Problem with Runnable is, you can't have call back methods. Task in new thread is executed & destroyed.  
 
 **Future** **Callable** introduced in Java 5  
-Callable is used to get callbacks & is typically used with ExecutorService.  
-`ExecutorService service = Executors.newFixedThreadPool(10);`  
-`Future<Integer> future = service.submit(new Task());`  
-`Integer result = future.get(); // blocking`  
+Callable is used to get callbacks & is typically used with ExecutorService (ExecutorService is a JDK API that simplifies running tasks in asynchronous mode. Generally speaking, ExecutorService automatically provides a pool of threads (`Executors.newFixedThreadPool(10)` or `new ThreadPoolExecutor(...)` etc)and an API (`submit` or `execute`) for assigning tasks to it).  
 
 `static class Task implements Callable<Integer> {`  
 `@Override`  
 `public Integer call() {`  
 `// do stuff here`  
 `}`  
+or in Java 8 way,  
+`Callable<Integer> callableTask = () -> {`  
+`// do stuff here`  
+`};`  
+
+`ExecutorService service = Executors.newFixedThreadPool(10);`  
+`Future<Integer> future = service.submit(new Task());`  
+`Integer result = future.get(); // blocking`  
+
 Problem with Future is, as soon as you call future.get(), main thread becomes blocking.  
 
 **CompletableFuture** is introduced in Java8  
