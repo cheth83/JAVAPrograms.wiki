@@ -22,10 +22,19 @@ One of the initial objectives behind the reactive streams was to be eventually i
 
 Popular frameworks to use for reactive programming in Java  
 **RxJava** Reactive Extensions, Popularly known as ReactiveX, provide API for asynchronous programming with Observable streams. These are available for multiple programming languages and platforms, for Java it's known as RxJava.  
-RxJava supports Reactive Streams since version 2.x with its Flowable base class (which implements Flow API), but it's a more significant set than Reactive Streams with several base classes like Flowable, Observable, Single, Completable.  
+RxJava supports Reactive Streams since version 2.x with its Flowable base class (which implements Flow API), but it's a more significant set than Reactive Streams with several base classes like Flowable, Observable, Single, Maybe, Completable.  
+**Observable** -> don't support backpressure. We should use it for sources that we merely consume and can't influence.  
+**Flowable** -> backpressure-aware sources can be created.  
+**Flowable BackpressureStrategy**  
+`BackpressureStrategy.BUFFER` source will buffer all the events until the subscriber can consume them.  
+`BackpressureStrategy.DROP` source will discard the events that cannot be consumed instead of buffering them. Newest elements might be discarded as well if subscriber can't keep up.  
+`BackpressureStrategy.LATEST` source to keep only the latest events, thus overwriting any previous values if the consumer can't keep up.  
+`BackpressureStrategy.ERROR` backpressure won't occur.  
+`BackpressureStrategy.MISSING` source will push elements without discarding or buffering.  
+
 **Project Reactor** reactive library, grounds-up based on the reactive streams specification, targetted towards building non-blocking applications on the JVM. It also happens to be the foundation of the reactive stack in the Spring ecosystem for Spring Webflux framework.  
 
-**Use case that better suits for reactive implementation** - John orders pizza, phones Bob, invites him to come, heads home, and gets his pizza delivered. But this time, he waits until Bob comes and only after that he turns the movie on. This is what the reactive approach is about. You wait till all async actions (changes) are completed and then proceed with further actions.  
+**Use case that better suits for reactive implementation (propagation of change)** - John orders pizza, phones Bob, invites him to come, heads home, and gets his pizza delivered. But this time, he waits until Bob comes and only after that he turns the movie on. This is what the reactive approach is about. You wait till all async actions (changes) are completed and then proceed with further actions.  
 
 ### Spring WebFlux
 **Why Reactive framework like Spring WebFlux?**  
