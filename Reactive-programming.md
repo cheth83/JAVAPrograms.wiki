@@ -32,6 +32,13 @@ RxJava supports Reactive Streams since version 2.x with its Flowable base class 
 `BackpressureStrategy.ERROR` backpressure won't occur.  
 `BackpressureStrategy.MISSING` source will push elements without discarding or buffering.  
 
+**Threading in RxJava** is done with help of Observables.**subscribeOn(Schedulers)**/Flowable.**runOn(Schedulers)**  
+subscribeOn/runOn operator changes the behavior by specifying a different Scheduler on which the Observable/Flowable operators should execute. subscribeOn operator can be given in any place in the Observable chain & if there are multiple subscribeOn operators, it'll be ignored.  
+`Schedulers.newThread()`  
+`Schedulers.io` threads are recycled and re-used, it's a good choice & good for io calls.  
+`Schedulers.computation` should be equal to number of CPU cores, good for CPU intensive tasks.  
+`Schedulers.from(Executor executor)`  
+
 **Reactor** reactive library, grounds-up based on the reactive streams specification, targeted towards building non-blocking applications on the JVM. It also happens to be the foundation of the reactive stack in the Spring ecosystem for Spring Webflux framework.  
 Like Observable & Flowable in RxJava, reactor has Flux & Mono publishers (implements org.reactivestreams.Publisher).  
 **Flux** is a Publisher that can emit 0 to N elements  
