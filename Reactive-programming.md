@@ -6,7 +6,7 @@
 
 Systems built as **Reactive Systems** are more flexible, loosely-coupled and scalable. This makes them easier to develop and amenable to change. They are significantly more tolerant of failure & for unpredictable load and when failure does occur they meet it with elegance rather than disaster. Reactive Systems are highly responsive, giving users effective interactive feedback.  
 
-**Reactive programming** is a programming paradigm where the focus is on developing asynchronous and non-blocking components. The core of reactive programming is a data stream that we can observe and react to, even apply back pressure as well. This leads to non-blocking execution and hence to better scalability with fewer threads of execution.  
+**Reactive programming** is a programming paradigm where the focus is on developing **asynchronous** and **non-blocking** components in **Functional/Declarative programming** style. The core of reactive programming is a data stream that we can observe and react to, even apply back pressure as well. This leads to non-blocking execution and hence to better scalability with fewer threads of execution.  
 reactive programming is an important step towards realizing a reactive system, but it's not everything!   
 
 **Reactive Streams** is a community initiative (2013) to provide a standard for asynchronous stream processing with non-blocking backpressure. The objective here was to define a set of interfaces, methods, and protocols that can describe the necessary operations and entities. These interfaces are there to serve as an SPI (Service Provider Interface) — a unification layer for different Reactive Streams implementations.  
@@ -32,13 +32,6 @@ RxJava supports Reactive Streams since version 2.x with its Flowable base class 
 `BackpressureStrategy.ERROR` backpressure won't occur.  
 `BackpressureStrategy.MISSING` source will push elements without discarding or buffering.  
 
-**Threading in RxJava** is done with help of Observables.**subscribeOn(Schedulers)**/Flowable.**runOn(Schedulers)**  
-subscribeOn/runOn operator changes the behavior by specifying a different Scheduler on which the Observable/Flowable operators should execute. subscribeOn operator can be given in any place in the Observable chain & if there are multiple subscribeOn operators, it'll be ignored.  
-`Schedulers.newThread()`  
-`Schedulers.io` threads are recycled and re-used, it's a good choice & good for io calls.  
-`Schedulers.computation` should be equal to number of CPU cores, good for CPU intensive tasks.  
-`Schedulers.from(Executor executor)`  
-
 **Reactor** reactive library, grounds-up based on the reactive streams specification, targeted towards building non-blocking applications on the JVM. It also happens to be the foundation of the reactive stack in the Spring ecosystem for Spring Webflux framework.  
 Like Observable & Flowable in RxJava, reactor has Flux & Mono publishers (implements org.reactivestreams.Publisher).  
 **Flux** is a Publisher that can emit 0 to N elements  
@@ -56,6 +49,26 @@ Similar kind of **Operators** are provided for RxJava, Reactor to create or to c
 **Working with time**	elapsed, interval, timestamp, timeout, timer  
 **Going back to the synchronous world**	block/blockingSingle, blockFirst/blockingFirst, blockLast/blockingLast, toIterable/blockingIterable
 Multicasting a Flux to several Subscribers	publish, cache, replay
+
+**Threading in RxJava/Reactor** is done with help of `Observables.subscribeOn(Schedulers)`/`Flowable.runOn(Schedulers)`/`Flux.subscribeOn(Schedulers)`.  
+subscribeOn/runOn operator changes the behavior by specifying a different Scheduler on which the Observable/Flowable operators should execute. subscribeOn operator can be given in any place in the Observable chain & if there are multiple subscribeOn operators, it'll be ignored.  
+`Schedulers.newThread()`  
+`Schedulers.io` threads are recycled and re-used, it's a good choice & good for io calls.  
+`Schedulers.computation` should be equal to number of CPU cores, good for CPU intensive tasks.  
+`Schedulers.from(Executor executor)`  
+`Observables.observerOn(Schedulers)`/`Flux.publishOn(Schedulers)` are like `subscribeOn` but only applicable for operators that follows this but  subscribeOn will be applicable to all operators in chain.  
+
+**few operators of Reactor**  
+`map` Synchronous operation, should be used when you want to do the transformation of an object /data in fixed time.  
+`flatMap` Asynchronous operation, should be used for non-blocking operations.  
+```
+Mono.just(Person("name", 12))
+        .map { person -> EnhancedPerson(person, "id-set", "savedInDb") }
+	.flatMap { person -> reactiveMongoDb.save(person) }
+```
+`concat` combines publishers in a sequential way. `Flux.concat(pub1, pub2).subscribe();`  
+`merge` does't combines publishers in a sequential way. Interweaves the values. `Flux.merge(pub1, pub2).subscribe();`  
+`zip/zipWith` agglutinates multiple sources together, i.e., waits for all the sources to emit one element and combines these elements into an output value (constructed by the provided combinator function). `Flux.zip(pub1, pub2, (val1, val2) -> val1 + "combine" + val2).subscribe();`  
 
 
 **Use case that better suits for reactive implementation (propagation of change)** - John orders pizza, phones Bob, invites him to come, heads home, and gets his pizza delivered. But this time, he waits until Bob comes and only after that he turns the movie on. This is what the reactive approach is about. You wait till all async actions (changes) are completed and then proceed with further actions.  
