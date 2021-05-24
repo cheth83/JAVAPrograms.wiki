@@ -50,13 +50,13 @@ Similar kind of **Operators** are provided for RxJava, Reactor to create or to c
 **Going back to the synchronous world**	block/blockingSingle, blockFirst/blockingFirst, blockLast/blockingLast, toIterable/blockingIterable
 Multicasting a Flux to several Subscribers	publish, cache, replay
 
-**Threading in RxJava/Reactor** is done with help of `Observables.subscribeOn(Schedulers)`/`Flowable.runOn(Schedulers)`/`Flux.subscribeOn(Schedulers)`.  
-subscribeOn/runOn operator changes the behavior by specifying a different Scheduler on which the Observable/Flowable operators should execute. subscribeOn operator can be given in any place in the Observable chain & if there are multiple subscribeOn operators, it'll be ignored.  
-`Schedulers.newThread()`  
-`Schedulers.io` threads are recycled and re-used, it's a good choice & good for io calls.  
-`Schedulers.computation` should be equal to number of CPU cores, good for CPU intensive tasks.  
+**Threading in RxJava/Reactor** is done with help of `Observables.subscribeOn(Schedulers)`/`Flowable.runOn(Schedulers)`/`Flux.subscribeOn(Schedulers)` - subscribeOn/runOn operator changes the behavior by specifying a different Scheduler on which the Observable/Flowable operators should execute. subscribeOn operator can be given in any place in the Observable chain & if there are multiple subscribeOn operators, it'll be ignored.  
+`Observables.observerOn(Schedulers)`/`Flux.publishOn(Schedulers)` are like `subscribeOn` but only applicable for operators that follows this but subscribeOn will be applicable to all operators in chain.  
+`Schedulers.newThread`/`Schedulers.single`  
+`Schedulers.io`/`Schedulers.boundedElastic` threads are recycled and re-used, it's a good choice & good for io calls.  
+`Schedulers.computation`/`Schedulers.parallel` should be equal to number of CPU cores, good for CPU intensive tasks.  
 `Schedulers.from(Executor executor)`  
-`Observables.observerOn(Schedulers)`/`Flux.publishOn(Schedulers)` are like `subscribeOn` but only applicable for operators that follows this but  subscribeOn will be applicable to all operators in chain.  
+
 
 **few operators of Reactor**  
 `map` Synchronous operation, should be used when you want to do the transformation of an object /data in fixed time.  
