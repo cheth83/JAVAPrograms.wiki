@@ -22,9 +22,13 @@ One of the initial objectives behind the reactive streams was to be eventually i
 
 Popular frameworks to use for reactive programming in Java  
 **RxJava** Reactive Extensions, Popularly known as ReactiveX, provide API for asynchronous programming with Observable streams. These are available for multiple programming languages and platforms, for Java it's known as RxJava.  
-RxJava supports Reactive Streams since version 2.x with its Flowable base class (which implements Flow API, org.reactivestreams.Publisher), but it's a more significant set than Reactive Streams with several base class publishers like Flowable, Observable, Single, Maybe, Completable.  
+RxJava supports Reactive Streams since version 2.x with its Flowable base class (which implements Flow API, org.reactivestreams.Publisher), but it's a more significant set than Reactive Streams with several base class publishers like Observable, Flowable, Single, Maybe, Completable.  
 **Observable** -> don't support backpressure. We should use it for sources that we merely consume and can't influence.  
 **Flowable** -> backpressure-aware sources can be created.  
+**Single** -> returns single event as response, not streaming response.  
+**Maybe** -> special kind of Observable which can only emit zero or one item, and report an error if the computation fails at some point.  
+**Completable** -> doesn't return response only signal indicating success or failure. _Represents a computation without any value but only indication for completion or exception._  
+
 **Flowable BackpressureStrategy**  
 `BackpressureStrategy.BUFFER` source will buffer all the events until the subscriber can consume them.  
 `BackpressureStrategy.DROP` source will discard the events that cannot be consumed instead of buffering them. Newest elements might be discarded as well if subscriber can't keep up.  
