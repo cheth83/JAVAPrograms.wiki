@@ -62,7 +62,7 @@ Multicasting a Flux to several Subscribers	publish, cache, replay
 `Schedulers.from(Executor executor)`  
 
 
-**few operators of Reactor**  
+**Operators of Reactor**  
 `map` Synchronous operation, should be used when you want to do the transformation of an object /data in fixed time.  
 `flatMap` Asynchronous operation, should be used for non-blocking operations.  
 ```
@@ -76,6 +76,8 @@ Mono.just(Person("name", 12))
 
 
 **Use case that better suits for reactive implementation (propagation of change)** - John orders pizza, phones Bob, invites him to come, heads home, and gets his pizza delivered. But this time, he waits until Bob comes and only after that he turns the movie on. This is what the reactive approach is about. You wait till all async actions (changes) are completed and then proceed with further actions.  
+
+Article explains the **evolution of Servlets from blocking to Async to Non-blocking to reactive** https://dzone.com/articles/understanding-spring-reactiveclient-to-server-comm  
 
 ### Spring WebFlux
 **Why Reactive framework like Spring WebFlux?**  
