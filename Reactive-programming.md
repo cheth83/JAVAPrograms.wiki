@@ -64,9 +64,9 @@ Multicasting a Flux to several Subscribers	publish, cache, replay
 
 **Operators of Reactor**  
 `map` Synchronous operation, should be used when you want to do the transformation of an object /data in fixed time.  
-`Mono#map` takes a `Function` that transforms a value of type T into another value, of type R. That transformation is thus done imperatively and synchronously (eg. transforming a String into an URL instance). map will just block the thread thereby affecting the pipeline's async behavior.
+`Mono#map` takes a `Function` that transforms a value of type T into another value, of type R. That transformation is thus done imperatively and synchronously (eg. transforming a String into an URL instance). map will just block the thread thereby affecting the pipeline's async behavior.  
 `flatMap` Asynchronous operation, should be used for non-blocking operations or in short anything which returns back Mono,Flux.  
-`Mono#flatMap` takes a Function that transforms a value into another Mono. That Mono could represent some asynchronous processing, like an HTTP request. Transformation function inside Mono#flatmap should return a Publisher (Mono) for flatMap operator to subscribe to.
+`Mono#flatMap` takes a Function that transforms a value into another Mono. That Mono could represent some asynchronous processing, like an HTTP request. Transformation function inside Mono#flatmap should return a Publisher (Mono) for flatMap operator to subscribe to.  
 
 ```
 Mono.just(Person("name", 12))
