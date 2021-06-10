@@ -43,3 +43,11 @@ transactional data -> application data.
 **Database versioning tools**  
 flyway.  
 liquibase. 
+
+
+
+### Couchbase
+Buckets in Couchbase DB  
+1. Couchbase buckets exist both in memory and on disk.  
+2. Ephemeral buckets exist only in memory.  
+3. Memcached buckets: These are designed to be used alongside other database platforms, such as ones employing relational database technology.    
