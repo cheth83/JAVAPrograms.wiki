@@ -1,4 +1,40 @@
+### What is Kafka?
+**Kafka is a distributed messaging system**, designed to move data at high volumes. <br>
+High throughput <br>
+Horizontally scalable <br>
+Reliable & durable <br>
+Loosely coupled Producers & consumers <br>
+Flexible publish-subscribe semantics <br>
 
+**Why Kafka was required?** <br>
+Before Kafka, high volume data movement was done through below techniques but wasn’t enough. <br>
+Database replication <br>
+Log shipping <br>
+Extract, Transform & Load (ETL) <br>
+Messaging - Limited scalability, Small messages, Requires rapid consumption, Not fault-tolerant (application) <br>
+Custom middleware magic - increasingly complex, Deceiving, Consistency concerns, Potentially expensive. <br>
+
+**Apache Kafka Architecure** <br>
+Producer -> TOPIC -> Consumer <br>
+**Broker**: Kafka keeps and maintains TOPICs in Broker. Broker is a S/W process/executable/daemon service runs in physical/virtual machine. Broker has access to resources in the machine ex: file system which it uses to store messages.
+More than one broker can be run in a single machine but each should have unique settings. <br>
+**Cluster**: grouping of multiple brokers. <br>
+**Apache zookeeper**:  manages distributed system/cluster (in Kafka, zookeeper manages multiple brokers as one cluster). <br>
+Centralised service for maintaining metadata about a cluster of distributed nodes <br>
+- configuration information <br>
+- health status <br>
+- group membership <br>
+Etc <br>
+
+**Distributed system** <br>
+Collection of resources that are instructed to achieve a specific goal. <br>
+Consist of multiple workers/nodes, Coordination among workers/nodes to ensure consistency & progress towards a common goal is required. <br>
+Each nodes communicates with other nodes through messages. <br>
+Controller does Election - leader is elected and leader maintains attendance, work items, status, etc. <br>
+other keywords of distributed systems: quorum, consensus/gossip protocol among nodes. <br>
+To achieve data redundancy (reliability), data is saved in multiple nodes. In Kafka term it’s called Replication factor. <br>
+
+### Commands
 `kafka-console-consumer.sh --bootstrap-server server_name:port,server_name:port,server_name:9092 --topic topic_name --from-beginning` To view messages in kafka topic  
 
 `kafka-topics.sh --zookeeper server_name:port,server_name:port,server_name:2181 --list` To list all topics in kafka cluster  
