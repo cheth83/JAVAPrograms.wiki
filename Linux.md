@@ -39,9 +39,9 @@ to install github version 2: (default centos package manager usually doesn't hav
 yum install https://repo.ius.io/ius-release-el7.rpm https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm  
 yum install git2u (if this command isn't working use below command)  
 yum --enablerepo=ius-archive install git2u  
-
-wget command: (to download file from internet)  
-wget https://github.com/git/git/archive/v2.1.2.tar.gz -O git.tar.gz  
+ 
+`wget https://github.com/git/git/archive/v2.1.2.tar.gz -O git.tar.gz` to download file from internet  
+`tar -xzf kafka_2.13-2.8.0.tgz` to un archive tar file.  
 
 to check if any website is working or not  
 curl -Is localhost:8080 | head -n 1  
