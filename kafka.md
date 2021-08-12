@@ -26,6 +26,11 @@ Centralised service for maintaining metadata about a cluster of distributed node
 - group membership <br>
 Etc <br>
 
+TOPICS  
+Partitions  
+Message Retention Policy  
+Consumer Offset  
+
 **Distributed system** <br>
 Collection of resources that are instructed to achieve a specific goal. <br>
 Consist of multiple workers/nodes, Coordination among workers/nodes to ensure consistency & progress towards a common goal is required. <br>
@@ -33,6 +38,13 @@ Each nodes communicates with other nodes through messages. <br>
 Controller does Election - leader is elected and leader maintains attendance, work items, status, etc. <br>
 other keywords of distributed systems: quorum, consensus/gossip protocol among nodes. <br>
 To achieve data redundancy (reliability), data is saved in multiple nodes. In Kafka term it’s called Replication factor. <br>
+
+**To start the Kafka environment**, Go to Kafka installation directory  
+Start the ZooKeeper service `$ bin/zookeeper-server-start.sh config/zookeeper.properties`  
+To test zookeeper is working or not `telnet localhost 2181`  
+Start the Kafka broker service `$ bin/kafka-server-start.sh config/server.properties`  
+
+
 
 ### Commands
 `kafka-console-consumer.sh --bootstrap-server server_name:port,server_name:port,server_name:9092 --topic topic_name --from-beginning` To view messages in kafka topic  
