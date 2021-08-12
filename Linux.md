@@ -146,3 +146,16 @@ ex:
 
 systemctl operates mainly with the core systemd process, but there are other components as well like log management (`journald/journalctl`) and user sessions (`logind/loginctl`) are handled by separate daemons and management utilities.
 
+
+**To create alias in Mac zshell**<br>
+`vi ~/.zshrc`<br>
+`alias gs='git status'`<br>
+`alias gf='git fetch'`<br>
+`alias gp='git pull'`<br>
+`alias gca='git commit -m'`<br>
+`alias gpo='git push origin'`<br>
+`source ~/.zshrc`<br>
+
+
+
+
