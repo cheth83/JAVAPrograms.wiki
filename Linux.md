@@ -152,7 +152,7 @@ systemctl operates mainly with the core systemd process, but there are other com
 `alias gs='git status'`<br>
 `alias gf='git fetch'`<br>
 `alias gp='git pull'`<br>
-`alias gca='git commit -m'`<br>
+`alias gca='git commit -a -m'`<br>
 `alias gpo='git push origin'`<br>
 `source ~/.zshrc`<br>
 
