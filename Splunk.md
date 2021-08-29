@@ -4,6 +4,9 @@ if we want to limit those fields: `| fields field_names`
 if we don't want a particular field to be displayed: `| fields - field_names`  
 
 ### commands
+
+`index=index_here sourcetype="sourcetype_here" "trace_id" "search_text"| spath executionTime | search executionTime=* | timechart max(executionTime) as "max(ms)"`
+
 **stats**  
 `| stats count by user` (all user's by count - users will be listed in first column, count in second column)  
 `| stats count by http_content_type`  
