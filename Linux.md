@@ -87,6 +87,12 @@ Permissions determines the kind of action the user can do to the file - r/w/x in
 6 – read and write  
 7 – read, write, and execute  
 
+**Disk usage commands**  
+`du -h` directory size  
+`du  -sh` total size of a directory  
+`df -h or df -h /appl/` is used to show the amount of free disk space available on Linux.  
+
+
 Command to change file permission: **chmod 775 file-name**  
 1st 7 indicates user has all the permission,  
 2nd 7 indicates group has all the permission,  
