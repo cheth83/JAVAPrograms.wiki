@@ -133,7 +133,8 @@ If we want to save command's output to a file,
 `jhat -J-Xmx2g -port 7001 /tmp/heapdump.hprof` To Analyse Heap Dump Run JHAT server on port 7001  
 `http://server_name:7001` -> To Access JHAT Server  
 
-`ps -ef | grep java` to list all process with details.    
+`ps -ef | grep java` to list all process with details.  
+`UID, PID, PPID, Processor utilization information in %, start time of the process, terminal from which the process was started, Total time for which the process has utilized CPU, The command and arguments executed.` ps -ef output headers.  
 `ls -ld /proc/pid` to check from how long process is running  
 `lsof -i -P -n | grep LISTEN` to see all open/active ports  
 `lsof -i:8082` to see process and if it's active and listening  
