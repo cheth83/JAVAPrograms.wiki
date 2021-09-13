@@ -90,6 +90,8 @@ Permissions determines the kind of action the user can do to the file - r/w/x in
 **Disk usage commands**  
 `du -h` directory size  
 `du  -sh` total size of a directory  
+`du -h --max-depth=1 /var` disk usage of the first-level subdirectories  
+`du -h /var/ | sort -rh | head -5` to print the 5 largest directories within the /var directory  
 `df -h or df -h /appl/` is used to show the amount of free disk space available on Linux.  
 
 
