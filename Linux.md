@@ -88,6 +88,7 @@ Permissions determines the kind of action the user can do to the file - r/w/x in
 7 – read, write, and execute  
 
 **Disk usage commands**  
+`du -sk *` all directories size from current directory
 `du -h` directory size  
 `du  -sh` total size of a directory  
 `du -h --max-depth=1 /var` disk usage of the first-level subdirectories  
