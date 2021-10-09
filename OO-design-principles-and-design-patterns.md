@@ -6,6 +6,7 @@
 4. Abstraction
   
 Core idea of OO Design is to achieve - **High Cohesion** and **Low Coupling** components/systems.  
+**Coupling** modules depend on each other in undesirable way. Bulk of s/w design is managing dependency.<br>
   
 # **Design Principles**  
 1. Encapsulate what varies (Identify the aspects of your application that vary and separate them from what stays the same).
