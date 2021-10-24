@@ -45,6 +45,14 @@ To achieve data redundancy (reliability), data is saved in multiple nodes. In Ka
 
 
 ### Commands
+**Kafka installed from Homebrew** <br>
+`zookeeper-server-start /usr/local/opt/kafka/libexec/config/zookeeper.properties` <br>
+`kafka-server-start /usr/local/opt/kafka/libexec/config/server.properties` <br>
+**To start kafka connect couchbase** <br>
+`cd $KAFKA_CONNECT_COUCHBASE_HOME` <br>
+`env CLASSPATH=lib/\* /usr/local/opt/kafka/bin/connect-standalone /usr/local/opt/kafka/libexec/config/connect-standalone.properties etc/quickstart-couchbase-source.properties` <br>
+<br>
+
 **To start the Kafka environment**, Go to Kafka installation directory  
 Start the ZooKeeper service `$ bin/zookeeper-server-start.sh config/zookeeper.properties`  
 To test zookeeper is working or not `telnet localhost 2181`  
