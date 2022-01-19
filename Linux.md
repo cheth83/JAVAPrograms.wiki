@@ -166,6 +166,8 @@ systemctl operates mainly with the core systemd process, but there are other com
 `alias gpo='git push origin'`<br>
 `source ~/.zshrc`<br>
 
-
-
+# Command line shortcuts
+`Option + click` to place cursor where ever you want in command line <br>
+`Control + a & e` to move the cursor to the beginning or to the end <br>
+`Control + U` to clear text in command line <br>
 
