@@ -40,4 +40,16 @@ When interface is compiled to javascript (by typescript), nothing is created bec
 is similar to Java with access specifiers, constructors, static members, usage of new keyword to create variables, etc
 Extend and implement keywords are similar to Java as well. <br>
 
+## Modules
+Modules are used to extract/separate code and are put into separate directory or js/ts files. <br>
+**Advantages**: Encapsulation, Reusability, can create higher-level abstractions (for easier code readability/maintainability). <br>
+Modules contains variable, function, class etc can be re-used through export, import keywords <br>
+Modules are imported through relative(./ or /, etc) or non-relative(without . or / and compiler search for these dependencies in node_modules dir) imports. <br>
+Multiple attributes/fields can be exported/imported in single line using '{}' and can create alias using 'as' keyword. <br>
+
+
+## Type declaration/definition files
+Type declaration files are wrapper around javascript libraries. To declare types for var, functions and other constructs in the library. This helps `tsc` to make sure library is used correctly. Can avoid run time problem as these are found at compile time.
+Extension: name.d.ts
+Naming convention: @types/lib-name
 
