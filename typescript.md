@@ -53,3 +53,7 @@ Type declaration files are wrapper around javascript libraries. To declare types
 Extension: name.d.ts
 Naming convention: @types/lib-name
 
+## Generics
+similar to Java
+
+
