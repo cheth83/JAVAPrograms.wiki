@@ -9,6 +9,7 @@ classes, earlier there was something called prototypes <br>
 JSON - JSON.stringify() & JSON.parse() <br>
 trailing commas also called dangling/terminal/final commas <br>
 for (const value of values) {} <br>
+hoisting - using variable in code even before declaring it. can happen with `var` keyword <br>
 
 ### pending items to learn
 Promises <br>
