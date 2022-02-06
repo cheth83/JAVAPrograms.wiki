@@ -18,4 +18,10 @@ for await (const value of values) {} <br>
 ## Other libs
 Babel - converts latest javascript language code to old versions compatible code. <br>
 
+# Node.js
+npm run command_name -> actual command can be defined in command_name field of scripts object of package.json file <br>
+`"scripts": {
+"command_name": "actual command"
+}`
+
 
