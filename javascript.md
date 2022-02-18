@@ -26,3 +26,10 @@ npm run command_name -> actual command can be defined in command_name field of s
 }`
 
 
+#### Data Types 
+`Undefined` -> variable is not declared yet or value is not assigned yet for a variable. Variables default value is undefined. <br>
+`Null` -> is an actual value. When we don't yet have value for a variable, null can be assigned. <br>
+Typeof null -> object <br>
+Typeof undefined -> undefined <br>
+
+
