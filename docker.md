@@ -45,8 +45,8 @@ docker stop container_name
 to remove container (this doesn't delete docker image)  
 docker rm container_name  
 
-to see logs for a particular container  
-docker logs container_name  
+
+`docker logs container_name` or `docker logs --tail 100 container_name`  to see logs for a particular container  
 
 to push docker image to docker hub/repo  
 docker push image_name  
