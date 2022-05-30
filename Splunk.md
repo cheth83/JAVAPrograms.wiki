@@ -50,3 +50,9 @@ if we don't want a particular field to be displayed: `| fields - field_names`
 **macros**  
 **data models/Pivot**  
 
+**if we want only few characters from timestamp, eval, substr method is used to fetch only first 10 chars**  
+`index=xxx sourcetype=yyy | spath name   | search name="http.response"   | spath url   | search url="any_url"   | spath method   | search method=GET  | spath elapsedMs   | search elapsedMs=* | spath timestamp | eval date=substr(timestamp, 1, 10) | table date, elapsedMs`  
+
+
+
+
