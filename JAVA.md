@@ -1,5 +1,3 @@
-mvn clean install -U -Djavax.net.ssl.trustStoreType=KeychainStore
-
 **Java**
 Statically typed language
  
