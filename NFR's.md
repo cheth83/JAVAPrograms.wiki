@@ -66,4 +66,18 @@ Key point: <br>
 SLAs are business-level and legal; SLOs are engineering-level. <br>
 
 
-Threat modeling using STRIDE
+### Threat modeling using STRIDE
+Threat modeling is a structured process for identifying and mitigating potential security threats in a system before they occur. <br>
+It helps engineering teams answer: <br>
+What can go wrong? <br>
+How serious is it? <br>
+What should we do to prevent it? <br>
+
+STRIDE is the most commonly used framework for classifying threats. <br>
+Spoofing: Pretending to be someone else <br>
+Tampering: Modifying data or code <br>
+Repudiation: Denying actions without proof <br>
+Information Disclosure: Unauthorized data exposure <br>
+Denial of Service (DoS): Making service unavailable <br>
+Elevation of Privilege: Gaining unauthorized access level <br>
+
